@@ -5,7 +5,7 @@
 **Document grain:** One document per appointment  
 **Scenario date:** 12 December 2026 (IST)
 
-MongoDB creates an `_id` field automatically unless one is supplied. The following are the 16 user-defined attributes.
+MongoDB creates an `_id` field automatically unless one is supplied. The following are the 18 user-defined attributes (including nested patient and doctor fields).
 
 | Field | BSON / logical type | Required? | Description / permitted values |
 |---|---|---:|---|
