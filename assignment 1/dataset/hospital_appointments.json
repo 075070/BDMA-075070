@@ -1,0 +1,6878 @@
+[
+  {
+    "appointment_id": "APT0001",
+    "patient": {
+      "patient_id": "P0001",
+      "name": "Avni Sethi",
+      "age": 24,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D203",
+      "name": "Dr. Kabir Sharma",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:30:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 500,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0002",
+    "patient": {
+      "patient_id": "P0002",
+      "name": "Neha Das",
+      "age": 48,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D203",
+      "name": "Dr. Kabir Sharma",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:47:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 61,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0003",
+    "patient": {
+      "patient_id": "P0003",
+      "name": "Sara Verma",
+      "age": 4,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D208",
+      "name": "Dr. Sana Khanna",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:04:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 35,
+    "patient_rating": 2,
+    "patient_feedback": "The process could have been smoother."
+  },
+  {
+    "appointment_id": "APT0004",
+    "patient": {
+      "patient_id": "P0004",
+      "name": "Kunal Rao",
+      "age": 69,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D208",
+      "name": "Dr. Sana Khanna",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:21:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 34,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0005",
+    "patient": {
+      "patient_id": "P0005",
+      "name": "Aisha Reddy",
+      "age": 24,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D211",
+      "name": "Dr. Vivaan Chopra",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:38:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 52,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0006",
+    "patient": {
+      "patient_id": "P0006",
+      "name": "Ishita Gupta",
+      "age": 53,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D216",
+      "name": "Dr. Maya Joshi",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:55:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 19,
+    "patient_rating": 5
+  },
+  {
+    "appointment_id": "APT0007",
+    "patient": {
+      "patient_id": "P0007",
+      "name": "Rhea Nair",
+      "age": 35,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D220",
+      "name": "Dr. Aditi Das",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:12:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 27,
+    "patient_rating": 3
+  },
+  {
+    "appointment_id": "APT0008",
+    "patient": {
+      "patient_id": "P0008",
+      "name": "Yash Bose",
+      "age": 43,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D226",
+      "name": "Dr. Ishita Kaur",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:29:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 18
+  },
+  {
+    "appointment_id": "APT0009",
+    "patient": {
+      "patient_id": "P0009",
+      "name": "Mira Singh",
+      "age": 75,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D203",
+      "name": "Dr. Kabir Sharma",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:46:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 58
+  },
+  {
+    "appointment_id": "APT0010",
+    "patient": {
+      "patient_id": "P0010",
+      "name": "Arjun Chopra",
+      "age": 32,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D220",
+      "name": "Dr. Aditi Das",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:03:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 700,
+    "booking_channel": "Phone"
+  },
+  {
+    "appointment_id": "APT0011",
+    "patient": {
+      "patient_id": "P0011",
+      "name": "Meera Saxena",
+      "age": 68,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D203",
+      "name": "Dr. Kabir Sharma",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:20:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 500,
+    "booking_channel": "Phone"
+  },
+  {
+    "appointment_id": "APT0012",
+    "patient": {
+      "patient_id": "P0012",
+      "name": "Samar Kapoor",
+      "age": 22,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D212",
+      "name": "Dr. Ira Gupta",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:37:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 12,
+    "patient_rating": 2,
+    "patient_feedback": "The visit was below my expectations."
+  },
+  {
+    "appointment_id": "APT0013",
+    "patient": {
+      "patient_id": "P0013",
+      "name": "Simran Ahuja",
+      "age": 4,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D223",
+      "name": "Dr. Samar Kohli",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:54:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 800,
+    "booking_channel": "Phone"
+  },
+  {
+    "appointment_id": "APT0014",
+    "patient": {
+      "patient_id": "P0014",
+      "name": "Advait Menon",
+      "age": 13,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D212",
+      "name": "Dr. Ira Gupta",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:11:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 50,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0015",
+    "patient": {
+      "patient_id": "P0015",
+      "name": "Ishaan Mehta",
+      "age": 38,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D223",
+      "name": "Dr. Samar Kohli",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:28:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 22
+  },
+  {
+    "appointment_id": "APT0016",
+    "patient": {
+      "patient_id": "P0016",
+      "name": "Pranav Joshi",
+      "age": 10,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D214",
+      "name": "Dr. Tara Menon",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:45:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 57
+  },
+  {
+    "appointment_id": "APT0017",
+    "patient": {
+      "patient_id": "P0017",
+      "name": "Vihaan Kohli",
+      "age": 50,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D202",
+      "name": "Dr. Meera Kapoor",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:02:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 47,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0018",
+    "patient": {
+      "patient_id": "P0018",
+      "name": "Dev Arora",
+      "age": 37,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D216",
+      "name": "Dr. Maya Joshi",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:19:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 52,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0019",
+    "patient": {
+      "patient_id": "P0019",
+      "name": "Anika Kaur",
+      "age": 43,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D201",
+      "name": "Dr. Aarav Mehta",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:36:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 17,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0020",
+    "patient": {
+      "patient_id": "P0020",
+      "name": "Kavya Agarwal",
+      "age": 28,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D201",
+      "name": "Dr. Aarav Mehta",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:53:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 500,
+    "booking_channel": "Phone"
+  },
+  {
+    "appointment_id": "APT0021",
+    "patient": {
+      "patient_id": "P0021",
+      "name": "Saanvi Bhatia",
+      "age": 27,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D211",
+      "name": "Dr. Vivaan Chopra",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:10:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 8,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0022",
+    "patient": {
+      "patient_id": "P0022",
+      "name": "Rahul Gill",
+      "age": 34,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D222",
+      "name": "Dr. Pooja Mishra",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:27:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 61,
+    "patient_rating": 3,
+    "patient_feedback": "The experience was average."
+  },
+  {
+    "appointment_id": "APT0023",
+    "patient": {
+      "patient_id": "P0023",
+      "name": "Aanya Tandon",
+      "age": 11,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D207",
+      "name": "Dr. Rohan Verma",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:44:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 35,
+    "patient_rating": 3,
+    "patient_feedback": "The experience was average."
+  },
+  {
+    "appointment_id": "APT0024",
+    "patient": {
+      "patient_id": "P0024",
+      "name": "Diya Malhotra",
+      "age": 39,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D204",
+      "name": "Dr. Ananya Rao",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:01:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 11,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0025",
+    "patient": {
+      "patient_id": "P0025",
+      "name": "Nikhil Mishra",
+      "age": 80,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D218",
+      "name": "Dr. Kiara Saxena",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:18:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 26,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0026",
+    "patient": {
+      "patient_id": "P0026",
+      "name": "Tanvi Dutta",
+      "age": 67,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D207",
+      "name": "Dr. Rohan Verma",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:35:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 38,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0027",
+    "patient": {
+      "patient_id": "P0027",
+      "name": "Pooja Khanna",
+      "age": 42,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D212",
+      "name": "Dr. Ira Gupta",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:52:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 22,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0028",
+    "patient": {
+      "patient_id": "P0028",
+      "name": "Akash Iyer",
+      "age": 25,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D221",
+      "name": "Dr. Neel Singh",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:09:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 15,
+    "patient_rating": 3,
+    "patient_feedback": "The experience was average."
+  },
+  {
+    "appointment_id": "APT0029",
+    "patient": {
+      "patient_id": "P0029",
+      "name": "Kabir Bansal",
+      "age": 54,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D224",
+      "name": "Dr. Riya Bose",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:26:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 53
+  },
+  {
+    "appointment_id": "APT0030",
+    "patient": {
+      "patient_id": "P0030",
+      "name": "Rohan Jain",
+      "age": 23,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D221",
+      "name": "Dr. Neel Singh",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:43:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 21,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0031",
+    "patient": {
+      "patient_id": "P0031",
+      "name": "Zoya Patel",
+      "age": 56,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D228",
+      "name": "Dr. Simran Reddy",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T12:00:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 35,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0032",
+    "patient": {
+      "patient_id": "P0032",
+      "name": "Aarav Sharma",
+      "age": 79,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D222",
+      "name": "Dr. Pooja Mishra",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T12:17:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 6,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0033",
+    "patient": {
+      "patient_id": "P0033",
+      "name": "Avni Sethi",
+      "age": 11,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D214",
+      "name": "Dr. Tara Menon",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:34:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 41,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0034",
+    "patient": {
+      "patient_id": "P0034",
+      "name": "Neha Das",
+      "age": 54,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D215",
+      "name": "Dr. Aditya Ahuja",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:51:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 35,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0035",
+    "patient": {
+      "patient_id": "P0035",
+      "name": "Sara Verma",
+      "age": 59,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D225",
+      "name": "Dr. Aman Patel",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:08:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 650,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0036",
+    "patient": {
+      "patient_id": "P0036",
+      "name": "Kunal Rao",
+      "age": 4,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D227",
+      "name": "Dr. Rahul Jain",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:25:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 49,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0037",
+    "patient": {
+      "patient_id": "P0037",
+      "name": "Aisha Reddy",
+      "age": 19,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D205",
+      "name": "Dr. Ishaan Malhotra",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:42:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Pending",
+    "consultation_fee": 1000,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0038",
+    "patient": {
+      "patient_id": "P0038",
+      "name": "Ishita Gupta",
+      "age": 53,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D222",
+      "name": "Dr. Pooja Mishra",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:59:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 18,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0039",
+    "patient": {
+      "patient_id": "P0039",
+      "name": "Rhea Nair",
+      "age": 56,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D208",
+      "name": "Dr. Sana Khanna",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:16:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 61,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0040",
+    "patient": {
+      "patient_id": "P0040",
+      "name": "Yash Bose",
+      "age": 24,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D213",
+      "name": "Dr. Karan Arora",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:33:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 61
+  },
+  {
+    "appointment_id": "APT0041",
+    "patient": {
+      "patient_id": "P0041",
+      "name": "Mira Singh",
+      "age": 38,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D209",
+      "name": "Dr. Arjun Sethi",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:50:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 62
+  },
+  {
+    "appointment_id": "APT0042",
+    "patient": {
+      "patient_id": "P0042",
+      "name": "Arjun Chopra",
+      "age": 9,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D209",
+      "name": "Dr. Arjun Sethi",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:07:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 800,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0043",
+    "patient": {
+      "patient_id": "P0043",
+      "name": "Meera Saxena",
+      "age": 26,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D222",
+      "name": "Dr. Pooja Mishra",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:24:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 43,
+    "patient_rating": 2,
+    "patient_feedback": "The process could have been smoother."
+  },
+  {
+    "appointment_id": "APT0044",
+    "patient": {
+      "patient_id": "P0044",
+      "name": "Samar Kapoor",
+      "age": 53,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D211",
+      "name": "Dr. Vivaan Chopra",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:41:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 6,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0045",
+    "patient": {
+      "patient_id": "P0045",
+      "name": "Simran Ahuja",
+      "age": 31,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D202",
+      "name": "Dr. Meera Kapoor",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:58:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 11,
+    "patient_rating": 5
+  },
+  {
+    "appointment_id": "APT0046",
+    "patient": {
+      "patient_id": "P0046",
+      "name": "Advait Menon",
+      "age": 68,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D209",
+      "name": "Dr. Arjun Sethi",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:15:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 23
+  },
+  {
+    "appointment_id": "APT0047",
+    "patient": {
+      "patient_id": "P0047",
+      "name": "Ishaan Mehta",
+      "age": 75,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D216",
+      "name": "Dr. Maya Joshi",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:32:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 59,
+    "patient_rating": 2,
+    "patient_feedback": "The process could have been smoother."
+  },
+  {
+    "appointment_id": "APT0048",
+    "patient": {
+      "patient_id": "P0048",
+      "name": "Pranav Joshi",
+      "age": 11,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D204",
+      "name": "Dr. Ananya Rao",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:49:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 49,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0049",
+    "patient": {
+      "patient_id": "P0049",
+      "name": "Vihaan Kohli",
+      "age": 55,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D226",
+      "name": "Dr. Ishita Kaur",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:06:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 32,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0050",
+    "patient": {
+      "patient_id": "P0050",
+      "name": "Dev Arora",
+      "age": 84,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D208",
+      "name": "Dr. Sana Khanna",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:23:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 49,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0051",
+    "patient": {
+      "patient_id": "P0051",
+      "name": "Anika Kaur",
+      "age": 33,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D218",
+      "name": "Dr. Kiara Saxena",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:40:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 57,
+    "patient_rating": 1,
+    "patient_feedback": "I was not fully satisfied with the visit."
+  },
+  {
+    "appointment_id": "APT0052",
+    "patient": {
+      "patient_id": "P0052",
+      "name": "Kavya Agarwal",
+      "age": 13,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D202",
+      "name": "Dr. Meera Kapoor",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:57:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 65,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0053",
+    "patient": {
+      "patient_id": "P0053",
+      "name": "Saanvi Bhatia",
+      "age": 46,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D222",
+      "name": "Dr. Pooja Mishra",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:14:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 30,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0054",
+    "patient": {
+      "patient_id": "P0054",
+      "name": "Rahul Gill",
+      "age": 54,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D226",
+      "name": "Dr. Ishita Kaur",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:31:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 62,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0055",
+    "patient": {
+      "patient_id": "P0055",
+      "name": "Aanya Tandon",
+      "age": 10,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D204",
+      "name": "Dr. Ananya Rao",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:48:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 49,
+    "patient_rating": 1,
+    "patient_feedback": "The waiting experience could be improved."
+  },
+  {
+    "appointment_id": "APT0056",
+    "patient": {
+      "patient_id": "P0056",
+      "name": "Diya Malhotra",
+      "age": 59,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D224",
+      "name": "Dr. Riya Bose",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:05:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 47,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0057",
+    "patient": {
+      "patient_id": "P0057",
+      "name": "Nikhil Mishra",
+      "age": 19,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D216",
+      "name": "Dr. Maya Joshi",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:22:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 43,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0058",
+    "patient": {
+      "patient_id": "P0058",
+      "name": "Tanvi Dutta",
+      "age": 8,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D220",
+      "name": "Dr. Aditi Das",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:39:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 700,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0059",
+    "patient": {
+      "patient_id": "P0059",
+      "name": "Pooja Khanna",
+      "age": 4,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D201",
+      "name": "Dr. Aarav Mehta",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:56:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 24,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0060",
+    "patient": {
+      "patient_id": "P0060",
+      "name": "Akash Iyer",
+      "age": 1,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D202",
+      "name": "Dr. Meera Kapoor",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:13:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 45,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0061",
+    "patient": {
+      "patient_id": "P0061",
+      "name": "Kabir Bansal",
+      "age": 69,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D221",
+      "name": "Dr. Neel Singh",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:30:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 20,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0062",
+    "patient": {
+      "patient_id": "P0062",
+      "name": "Rohan Jain",
+      "age": 74,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D226",
+      "name": "Dr. Ishita Kaur",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:47:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 58,
+    "patient_rating": 3,
+    "patient_feedback": "The experience was average."
+  },
+  {
+    "appointment_id": "APT0063",
+    "patient": {
+      "patient_id": "P0063",
+      "name": "Zoya Patel",
+      "age": 57,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D204",
+      "name": "Dr. Ananya Rao",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T12:04:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 46,
+    "patient_rating": 3
+  },
+  {
+    "appointment_id": "APT0064",
+    "patient": {
+      "patient_id": "P0064",
+      "name": "Aarav Sharma",
+      "age": 22,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D211",
+      "name": "Dr. Vivaan Chopra",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T12:21:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 6,
+    "patient_rating": 5
+  },
+  {
+    "appointment_id": "APT0065",
+    "patient": {
+      "patient_id": "P0065",
+      "name": "Avni Sethi",
+      "age": 82,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D222",
+      "name": "Dr. Pooja Mishra",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:38:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 7,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0066",
+    "patient": {
+      "patient_id": "P0066",
+      "name": "Neha Das",
+      "age": 33,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D201",
+      "name": "Dr. Aarav Mehta",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:55:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in"
+  },
+  {
+    "appointment_id": "APT0067",
+    "patient": {
+      "patient_id": "P0067",
+      "name": "Sara Verma",
+      "age": 70,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D202",
+      "name": "Dr. Meera Kapoor",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:12:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 500,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0068",
+    "patient": {
+      "patient_id": "P0068",
+      "name": "Kunal Rao",
+      "age": 82,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D201",
+      "name": "Dr. Aarav Mehta",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:29:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 39,
+    "patient_rating": 2,
+    "patient_feedback": "The process could have been smoother."
+  },
+  {
+    "appointment_id": "APT0069",
+    "patient": {
+      "patient_id": "P0069",
+      "name": "Aisha Reddy",
+      "age": 62,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D213",
+      "name": "Dr. Karan Arora",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:46:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 600,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0070",
+    "patient": {
+      "patient_id": "P0070",
+      "name": "Ishita Gupta",
+      "age": 61,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D216",
+      "name": "Dr. Maya Joshi",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:03:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 600,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0071",
+    "patient": {
+      "patient_id": "P0071",
+      "name": "Rhea Nair",
+      "age": 23,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D212",
+      "name": "Dr. Ira Gupta",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:20:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 42,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0072",
+    "patient": {
+      "patient_id": "P0072",
+      "name": "Yash Bose",
+      "age": 75,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D223",
+      "name": "Dr. Samar Kohli",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:37:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Pending",
+    "consultation_fee": 800,
+    "booking_channel": "Phone"
+  },
+  {
+    "appointment_id": "APT0073",
+    "patient": {
+      "patient_id": "P0073",
+      "name": "Mira Singh",
+      "age": 15,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D224",
+      "name": "Dr. Riya Bose",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:54:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 54,
+    "patient_rating": 5
+  },
+  {
+    "appointment_id": "APT0074",
+    "patient": {
+      "patient_id": "P0074",
+      "name": "Arjun Chopra",
+      "age": 16,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D204",
+      "name": "Dr. Ananya Rao",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:11:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 26
+  },
+  {
+    "appointment_id": "APT0075",
+    "patient": {
+      "patient_id": "P0075",
+      "name": "Meera Saxena",
+      "age": 47,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D219",
+      "name": "Dr. Dev Iyer",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:28:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Pending",
+    "consultation_fee": 700,
+    "booking_channel": "Phone"
+  },
+  {
+    "appointment_id": "APT0076",
+    "patient": {
+      "patient_id": "P0076",
+      "name": "Samar Kapoor",
+      "age": 79,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D228",
+      "name": "Dr. Simran Reddy",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:45:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 26,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0077",
+    "patient": {
+      "patient_id": "P0077",
+      "name": "Simran Ahuja",
+      "age": 44,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D203",
+      "name": "Dr. Kabir Sharma",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:02:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Pending",
+    "consultation_fee": 500,
+    "booking_channel": "Phone"
+  },
+  {
+    "appointment_id": "APT0078",
+    "patient": {
+      "patient_id": "P0078",
+      "name": "Advait Menon",
+      "age": 61,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D201",
+      "name": "Dr. Aarav Mehta",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:19:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 19,
+    "patient_rating": 3,
+    "patient_feedback": "The experience was average."
+  },
+  {
+    "appointment_id": "APT0079",
+    "patient": {
+      "patient_id": "P0079",
+      "name": "Ishaan Mehta",
+      "age": 2,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D201",
+      "name": "Dr. Aarav Mehta",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:36:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in"
+  },
+  {
+    "appointment_id": "APT0080",
+    "patient": {
+      "patient_id": "P0080",
+      "name": "Pranav Joshi",
+      "age": 15,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D203",
+      "name": "Dr. Kabir Sharma",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:53:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 50,
+    "patient_rating": 2,
+    "patient_feedback": "The process could have been smoother."
+  },
+  {
+    "appointment_id": "APT0081",
+    "patient": {
+      "patient_id": "P0081",
+      "name": "Vihaan Kohli",
+      "age": 58,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D215",
+      "name": "Dr. Aditya Ahuja",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:10:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 9,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0082",
+    "patient": {
+      "patient_id": "P0082",
+      "name": "Dev Arora",
+      "age": 44,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D207",
+      "name": "Dr. Rohan Verma",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:27:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 14,
+    "patient_rating": 3,
+    "patient_feedback": "The consultation was satisfactory."
+  },
+  {
+    "appointment_id": "APT0083",
+    "patient": {
+      "patient_id": "P0083",
+      "name": "Anika Kaur",
+      "age": 60,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D203",
+      "name": "Dr. Kabir Sharma",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:44:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 31
+  },
+  {
+    "appointment_id": "APT0084",
+    "patient": {
+      "patient_id": "P0084",
+      "name": "Kavya Agarwal",
+      "age": 64,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D212",
+      "name": "Dr. Ira Gupta",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:01:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 800,
+    "booking_channel": "Phone"
+  },
+  {
+    "appointment_id": "APT0085",
+    "patient": {
+      "patient_id": "P0085",
+      "name": "Saanvi Bhatia",
+      "age": 9,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D220",
+      "name": "Dr. Aditi Das",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:18:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 38,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0086",
+    "patient": {
+      "patient_id": "P0086",
+      "name": "Rahul Gill",
+      "age": 9,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D204",
+      "name": "Dr. Ananya Rao",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:35:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 7,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0087",
+    "patient": {
+      "patient_id": "P0087",
+      "name": "Aanya Tandon",
+      "age": 16,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D225",
+      "name": "Dr. Aman Patel",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:52:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 45,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0088",
+    "patient": {
+      "patient_id": "P0088",
+      "name": "Diya Malhotra",
+      "age": 62,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D205",
+      "name": "Dr. Ishaan Malhotra",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:09:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 1000,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0089",
+    "patient": {
+      "patient_id": "P0089",
+      "name": "Nikhil Mishra",
+      "age": 7,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D220",
+      "name": "Dr. Aditi Das",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:26:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 42,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0090",
+    "patient": {
+      "patient_id": "P0090",
+      "name": "Tanvi Dutta",
+      "age": 60,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D201",
+      "name": "Dr. Aarav Mehta",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:43:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 11
+  },
+  {
+    "appointment_id": "APT0091",
+    "patient": {
+      "patient_id": "P0091",
+      "name": "Pooja Khanna",
+      "age": 38,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D218",
+      "name": "Dr. Kiara Saxena",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:00:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 24,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0092",
+    "patient": {
+      "patient_id": "P0092",
+      "name": "Akash Iyer",
+      "age": 66,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D202",
+      "name": "Dr. Meera Kapoor",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:17:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 54,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0093",
+    "patient": {
+      "patient_id": "P0093",
+      "name": "Kabir Bansal",
+      "age": 72,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D222",
+      "name": "Dr. Pooja Mishra",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:34:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 20,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0094",
+    "patient": {
+      "patient_id": "P0094",
+      "name": "Rohan Jain",
+      "age": 31,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D210",
+      "name": "Dr. Nisha Nair",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:51:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 800,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0095",
+    "patient": {
+      "patient_id": "P0095",
+      "name": "Zoya Patel",
+      "age": 50,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D214",
+      "name": "Dr. Tara Menon",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T12:08:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 59,
+    "patient_rating": 3,
+    "patient_feedback": "The experience was average."
+  },
+  {
+    "appointment_id": "APT0096",
+    "patient": {
+      "patient_id": "P0096",
+      "name": "Aarav Sharma",
+      "age": 80,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D228",
+      "name": "Dr. Simran Reddy",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T12:25:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 42,
+    "patient_rating": 1
+  },
+  {
+    "appointment_id": "APT0097",
+    "patient": {
+      "patient_id": "P0097",
+      "name": "Avni Sethi",
+      "age": 40,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D211",
+      "name": "Dr. Vivaan Chopra",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:42:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 42,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0098",
+    "patient": {
+      "patient_id": "P0098",
+      "name": "Neha Das",
+      "age": 5,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D224",
+      "name": "Dr. Riya Bose",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:59:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 800,
+    "booking_channel": "Walk-in"
+  },
+  {
+    "appointment_id": "APT0099",
+    "patient": {
+      "patient_id": "P0099",
+      "name": "Sara Verma",
+      "age": 85,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D215",
+      "name": "Dr. Aditya Ahuja",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:16:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 600,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0100",
+    "patient": {
+      "patient_id": "P0100",
+      "name": "Kunal Rao",
+      "age": 40,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D227",
+      "name": "Dr. Rahul Jain",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:33:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 35
+  },
+  {
+    "appointment_id": "APT0101",
+    "patient": {
+      "patient_id": "P0101",
+      "name": "Aisha Reddy",
+      "age": 41,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D202",
+      "name": "Dr. Meera Kapoor",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:50:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 14,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0102",
+    "patient": {
+      "patient_id": "P0102",
+      "name": "Ishita Gupta",
+      "age": 16,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D202",
+      "name": "Dr. Meera Kapoor",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:07:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 30,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0103",
+    "patient": {
+      "patient_id": "P0103",
+      "name": "Rhea Nair",
+      "age": 81,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D219",
+      "name": "Dr. Dev Iyer",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:24:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 23
+  },
+  {
+    "appointment_id": "APT0104",
+    "patient": {
+      "patient_id": "P0104",
+      "name": "Yash Bose",
+      "age": 58,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D214",
+      "name": "Dr. Tara Menon",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:41:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 600,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0105",
+    "patient": {
+      "patient_id": "P0105",
+      "name": "Mira Singh",
+      "age": 48,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D203",
+      "name": "Dr. Kabir Sharma",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:58:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in"
+  },
+  {
+    "appointment_id": "APT0106",
+    "patient": {
+      "patient_id": "P0106",
+      "name": "Arjun Chopra",
+      "age": 23,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D204",
+      "name": "Dr. Ananya Rao",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:15:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 59,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0107",
+    "patient": {
+      "patient_id": "P0107",
+      "name": "Meera Saxena",
+      "age": 76,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D202",
+      "name": "Dr. Meera Kapoor",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:32:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 38,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0108",
+    "patient": {
+      "patient_id": "P0108",
+      "name": "Samar Kapoor",
+      "age": 12,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D218",
+      "name": "Dr. Kiara Saxena",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:49:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 7,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0109",
+    "patient": {
+      "patient_id": "P0109",
+      "name": "Simran Ahuja",
+      "age": 64,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D221",
+      "name": "Dr. Neel Singh",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:06:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 800,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0110",
+    "patient": {
+      "patient_id": "P0110",
+      "name": "Advait Menon",
+      "age": 81,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D221",
+      "name": "Dr. Neel Singh",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:23:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 800,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0111",
+    "patient": {
+      "patient_id": "P0111",
+      "name": "Ishaan Mehta",
+      "age": 73,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D204",
+      "name": "Dr. Ananya Rao",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:40:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 54,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0112",
+    "patient": {
+      "patient_id": "P0112",
+      "name": "Pranav Joshi",
+      "age": 17,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D215",
+      "name": "Dr. Aditya Ahuja",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:57:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 600,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0113",
+    "patient": {
+      "patient_id": "P0113",
+      "name": "Vihaan Kohli",
+      "age": 23,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D209",
+      "name": "Dr. Arjun Sethi",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:14:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 14
+  },
+  {
+    "appointment_id": "APT0114",
+    "patient": {
+      "patient_id": "P0114",
+      "name": "Dev Arora",
+      "age": 78,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D223",
+      "name": "Dr. Samar Kohli",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:31:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 62,
+    "patient_rating": 3,
+    "patient_feedback": "The consultation was satisfactory."
+  },
+  {
+    "appointment_id": "APT0115",
+    "patient": {
+      "patient_id": "P0115",
+      "name": "Anika Kaur",
+      "age": 4,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D209",
+      "name": "Dr. Arjun Sethi",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:48:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 60,
+    "patient_rating": 5
+  },
+  {
+    "appointment_id": "APT0116",
+    "patient": {
+      "patient_id": "P0116",
+      "name": "Kavya Agarwal",
+      "age": 3,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D206",
+      "name": "Dr. Diya Bhatia",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:05:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 38,
+    "patient_rating": 1,
+    "patient_feedback": "I was not fully satisfied with the visit."
+  },
+  {
+    "appointment_id": "APT0117",
+    "patient": {
+      "patient_id": "P0117",
+      "name": "Saanvi Bhatia",
+      "age": 6,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D226",
+      "name": "Dr. Ishita Kaur",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:22:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 17
+  },
+  {
+    "appointment_id": "APT0118",
+    "patient": {
+      "patient_id": "P0118",
+      "name": "Rahul Gill",
+      "age": 45,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D210",
+      "name": "Dr. Nisha Nair",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:39:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 6
+  },
+  {
+    "appointment_id": "APT0119",
+    "patient": {
+      "patient_id": "P0119",
+      "name": "Aanya Tandon",
+      "age": 4,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D224",
+      "name": "Dr. Riya Bose",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:56:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 48,
+    "patient_rating": 1,
+    "patient_feedback": "The waiting experience could be improved."
+  },
+  {
+    "appointment_id": "APT0120",
+    "patient": {
+      "patient_id": "P0120",
+      "name": "Diya Malhotra",
+      "age": 5,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D213",
+      "name": "Dr. Karan Arora",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:13:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 25,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0121",
+    "patient": {
+      "patient_id": "P0121",
+      "name": "Nikhil Mishra",
+      "age": 45,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D217",
+      "name": "Dr. Reyansh Gill",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:30:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 44,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0122",
+    "patient": {
+      "patient_id": "P0122",
+      "name": "Tanvi Dutta",
+      "age": 84,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D205",
+      "name": "Dr. Ishaan Malhotra",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:47:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Pending",
+    "consultation_fee": 1000,
+    "booking_channel": "Phone"
+  },
+  {
+    "appointment_id": "APT0123",
+    "patient": {
+      "patient_id": "P0123",
+      "name": "Pooja Khanna",
+      "age": 62,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D210",
+      "name": "Dr. Nisha Nair",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:04:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 30,
+    "patient_rating": 3,
+    "patient_feedback": "The experience was average."
+  },
+  {
+    "appointment_id": "APT0124",
+    "patient": {
+      "patient_id": "P0124",
+      "name": "Akash Iyer",
+      "age": 78,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D211",
+      "name": "Dr. Vivaan Chopra",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:21:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 46
+  },
+  {
+    "appointment_id": "APT0125",
+    "patient": {
+      "patient_id": "P0125",
+      "name": "Kabir Bansal",
+      "age": 37,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D209",
+      "name": "Dr. Arjun Sethi",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:38:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 12,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0126",
+    "patient": {
+      "patient_id": "P0126",
+      "name": "Rohan Jain",
+      "age": 15,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D202",
+      "name": "Dr. Meera Kapoor",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:55:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 500,
+    "booking_channel": "Phone"
+  },
+  {
+    "appointment_id": "APT0127",
+    "patient": {
+      "patient_id": "P0127",
+      "name": "Zoya Patel",
+      "age": 65,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D206",
+      "name": "Dr. Diya Bhatia",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T12:12:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 20,
+    "patient_rating": 2,
+    "patient_feedback": "The process could have been smoother."
+  },
+  {
+    "appointment_id": "APT0128",
+    "patient": {
+      "patient_id": "P0128",
+      "name": "Aarav Sharma",
+      "age": 70,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D208",
+      "name": "Dr. Sana Khanna",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T12:29:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 42
+  },
+  {
+    "appointment_id": "APT0129",
+    "patient": {
+      "patient_id": "P0129",
+      "name": "Avni Sethi",
+      "age": 66,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D210",
+      "name": "Dr. Nisha Nair",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:46:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 13,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0130",
+    "patient": {
+      "patient_id": "P0130",
+      "name": "Neha Das",
+      "age": 61,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D221",
+      "name": "Dr. Neel Singh",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:03:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 19
+  },
+  {
+    "appointment_id": "APT0131",
+    "patient": {
+      "patient_id": "P0131",
+      "name": "Sara Verma",
+      "age": 7,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D211",
+      "name": "Dr. Vivaan Chopra",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:20:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 44
+  },
+  {
+    "appointment_id": "APT0132",
+    "patient": {
+      "patient_id": "P0132",
+      "name": "Kunal Rao",
+      "age": 61,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D208",
+      "name": "Dr. Sana Khanna",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:37:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 49,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0133",
+    "patient": {
+      "patient_id": "P0133",
+      "name": "Aisha Reddy",
+      "age": 85,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D227",
+      "name": "Dr. Rahul Jain",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:54:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 650,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0134",
+    "patient": {
+      "patient_id": "P0134",
+      "name": "Ishita Gupta",
+      "age": 1,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D204",
+      "name": "Dr. Ananya Rao",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:11:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 9,
+    "patient_rating": 5
+  },
+  {
+    "appointment_id": "APT0135",
+    "patient": {
+      "patient_id": "P0135",
+      "name": "Rhea Nair",
+      "age": 72,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D209",
+      "name": "Dr. Arjun Sethi",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:28:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Pending",
+    "consultation_fee": 800,
+    "booking_channel": "Phone"
+  },
+  {
+    "appointment_id": "APT0136",
+    "patient": {
+      "patient_id": "P0136",
+      "name": "Yash Bose",
+      "age": 66,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D205",
+      "name": "Dr. Ishaan Malhotra",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:45:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 38,
+    "patient_rating": 3
+  },
+  {
+    "appointment_id": "APT0137",
+    "patient": {
+      "patient_id": "P0137",
+      "name": "Mira Singh",
+      "age": 29,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D227",
+      "name": "Dr. Rahul Jain",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:02:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 32,
+    "patient_rating": 2,
+    "patient_feedback": "The visit was below my expectations."
+  },
+  {
+    "appointment_id": "APT0138",
+    "patient": {
+      "patient_id": "P0138",
+      "name": "Arjun Chopra",
+      "age": 19,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D218",
+      "name": "Dr. Kiara Saxena",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:19:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 27
+  },
+  {
+    "appointment_id": "APT0139",
+    "patient": {
+      "patient_id": "P0139",
+      "name": "Meera Saxena",
+      "age": 59,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D224",
+      "name": "Dr. Riya Bose",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:36:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 14,
+    "patient_rating": 3,
+    "patient_feedback": "The consultation was satisfactory."
+  },
+  {
+    "appointment_id": "APT0140",
+    "patient": {
+      "patient_id": "P0140",
+      "name": "Samar Kapoor",
+      "age": 35,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D213",
+      "name": "Dr. Karan Arora",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:53:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 9
+  },
+  {
+    "appointment_id": "APT0141",
+    "patient": {
+      "patient_id": "P0141",
+      "name": "Simran Ahuja",
+      "age": 41,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D215",
+      "name": "Dr. Aditya Ahuja",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:10:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 17,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0142",
+    "patient": {
+      "patient_id": "P0142",
+      "name": "Advait Menon",
+      "age": 59,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D201",
+      "name": "Dr. Aarav Mehta",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:27:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 17,
+    "patient_rating": 1
+  },
+  {
+    "appointment_id": "APT0143",
+    "patient": {
+      "patient_id": "P0143",
+      "name": "Ishaan Mehta",
+      "age": 52,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D215",
+      "name": "Dr. Aditya Ahuja",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:44:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 22,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0144",
+    "patient": {
+      "patient_id": "P0144",
+      "name": "Pranav Joshi",
+      "age": 47,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D217",
+      "name": "Dr. Reyansh Gill",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:01:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 64,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0145",
+    "patient": {
+      "patient_id": "P0145",
+      "name": "Vihaan Kohli",
+      "age": 75,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D201",
+      "name": "Dr. Aarav Mehta",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:18:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 52,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0146",
+    "patient": {
+      "patient_id": "P0146",
+      "name": "Dev Arora",
+      "age": 59,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D216",
+      "name": "Dr. Maya Joshi",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:35:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 52,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0147",
+    "patient": {
+      "patient_id": "P0147",
+      "name": "Anika Kaur",
+      "age": 62,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D217",
+      "name": "Dr. Reyansh Gill",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:52:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 28,
+    "patient_rating": 2,
+    "patient_feedback": "The visit was below my expectations."
+  },
+  {
+    "appointment_id": "APT0148",
+    "patient": {
+      "patient_id": "P0148",
+      "name": "Kavya Agarwal",
+      "age": 15,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D207",
+      "name": "Dr. Rohan Verma",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:09:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 20,
+    "patient_rating": 5
+  },
+  {
+    "appointment_id": "APT0149",
+    "patient": {
+      "patient_id": "P0149",
+      "name": "Saanvi Bhatia",
+      "age": 4,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D227",
+      "name": "Dr. Rahul Jain",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:26:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 19,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0150",
+    "patient": {
+      "patient_id": "P0150",
+      "name": "Rahul Gill",
+      "age": 3,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D217",
+      "name": "Dr. Reyansh Gill",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:43:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 29,
+    "patient_rating": 2,
+    "patient_feedback": "The process could have been smoother."
+  },
+  {
+    "appointment_id": "APT0151",
+    "patient": {
+      "patient_id": "P0151",
+      "name": "Aanya Tandon",
+      "age": 7,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D211",
+      "name": "Dr. Vivaan Chopra",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:00:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 26
+  },
+  {
+    "appointment_id": "APT0152",
+    "patient": {
+      "patient_id": "P0152",
+      "name": "Diya Malhotra",
+      "age": 55,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D221",
+      "name": "Dr. Neel Singh",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:17:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 41
+  },
+  {
+    "appointment_id": "APT0153",
+    "patient": {
+      "patient_id": "P0153",
+      "name": "Nikhil Mishra",
+      "age": 48,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D207",
+      "name": "Dr. Rohan Verma",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:34:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Pending",
+    "consultation_fee": 1000,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0154",
+    "patient": {
+      "patient_id": "P0154",
+      "name": "Tanvi Dutta",
+      "age": 36,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D204",
+      "name": "Dr. Ananya Rao",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:51:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 20,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0155",
+    "patient": {
+      "patient_id": "P0155",
+      "name": "Pooja Khanna",
+      "age": 17,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D219",
+      "name": "Dr. Dev Iyer",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:08:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 10,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0156",
+    "patient": {
+      "patient_id": "P0156",
+      "name": "Akash Iyer",
+      "age": 41,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D210",
+      "name": "Dr. Nisha Nair",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:25:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 800,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0157",
+    "patient": {
+      "patient_id": "P0157",
+      "name": "Kabir Bansal",
+      "age": 19,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D218",
+      "name": "Dr. Kiara Saxena",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:42:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 14
+  },
+  {
+    "appointment_id": "APT0158",
+    "patient": {
+      "patient_id": "P0158",
+      "name": "Rohan Jain",
+      "age": 47,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D205",
+      "name": "Dr. Ishaan Malhotra",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:59:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 1000,
+    "booking_channel": "Walk-in"
+  },
+  {
+    "appointment_id": "APT0159",
+    "patient": {
+      "patient_id": "P0159",
+      "name": "Zoya Patel",
+      "age": 82,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D213",
+      "name": "Dr. Karan Arora",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T12:16:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 8,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0160",
+    "patient": {
+      "patient_id": "P0160",
+      "name": "Aarav Sharma",
+      "age": 18,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D224",
+      "name": "Dr. Riya Bose",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:33:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 31,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0161",
+    "patient": {
+      "patient_id": "P0161",
+      "name": "Avni Sethi",
+      "age": 58,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D204",
+      "name": "Dr. Ananya Rao",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:50:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 46
+  },
+  {
+    "appointment_id": "APT0162",
+    "patient": {
+      "patient_id": "P0162",
+      "name": "Neha Das",
+      "age": 2,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D216",
+      "name": "Dr. Maya Joshi",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:07:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 21
+  },
+  {
+    "appointment_id": "APT0163",
+    "patient": {
+      "patient_id": "P0163",
+      "name": "Sara Verma",
+      "age": 32,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D217",
+      "name": "Dr. Reyansh Gill",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:24:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 56,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0164",
+    "patient": {
+      "patient_id": "P0164",
+      "name": "Kunal Rao",
+      "age": 45,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D202",
+      "name": "Dr. Meera Kapoor",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:41:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 47,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0165",
+    "patient": {
+      "patient_id": "P0165",
+      "name": "Aisha Reddy",
+      "age": 29,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D216",
+      "name": "Dr. Maya Joshi",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:58:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 54,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0166",
+    "patient": {
+      "patient_id": "P0166",
+      "name": "Ishita Gupta",
+      "age": 63,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D227",
+      "name": "Dr. Rahul Jain",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:15:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 46,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0167",
+    "patient": {
+      "patient_id": "P0167",
+      "name": "Rhea Nair",
+      "age": 20,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D214",
+      "name": "Dr. Tara Menon",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:32:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 37,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0168",
+    "patient": {
+      "patient_id": "P0168",
+      "name": "Yash Bose",
+      "age": 11,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D226",
+      "name": "Dr. Ishita Kaur",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:49:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 14
+  },
+  {
+    "appointment_id": "APT0169",
+    "patient": {
+      "patient_id": "P0169",
+      "name": "Mira Singh",
+      "age": 26,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D206",
+      "name": "Dr. Diya Bhatia",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:06:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 5,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0170",
+    "patient": {
+      "patient_id": "P0170",
+      "name": "Arjun Chopra",
+      "age": 31,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D201",
+      "name": "Dr. Aarav Mehta",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:23:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 23,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0171",
+    "patient": {
+      "patient_id": "P0171",
+      "name": "Meera Saxena",
+      "age": 28,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D226",
+      "name": "Dr. Ishita Kaur",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:40:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 43,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0172",
+    "patient": {
+      "patient_id": "P0172",
+      "name": "Samar Kapoor",
+      "age": 54,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D211",
+      "name": "Dr. Vivaan Chopra",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:57:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 52,
+    "patient_rating": 2
+  },
+  {
+    "appointment_id": "APT0173",
+    "patient": {
+      "patient_id": "P0173",
+      "name": "Simran Ahuja",
+      "age": 61,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D209",
+      "name": "Dr. Arjun Sethi",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:14:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 24,
+    "patient_rating": 3
+  },
+  {
+    "appointment_id": "APT0174",
+    "patient": {
+      "patient_id": "P0174",
+      "name": "Advait Menon",
+      "age": 5,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D223",
+      "name": "Dr. Samar Kohli",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:31:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 9,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0175",
+    "patient": {
+      "patient_id": "P0175",
+      "name": "Ishaan Mehta",
+      "age": 26,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D220",
+      "name": "Dr. Aditi Das",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:48:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 19
+  },
+  {
+    "appointment_id": "APT0176",
+    "patient": {
+      "patient_id": "P0176",
+      "name": "Pranav Joshi",
+      "age": 42,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D214",
+      "name": "Dr. Tara Menon",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:05:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 29,
+    "patient_rating": 1
+  },
+  {
+    "appointment_id": "APT0177",
+    "patient": {
+      "patient_id": "P0177",
+      "name": "Vihaan Kohli",
+      "age": 52,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D225",
+      "name": "Dr. Aman Patel",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:22:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 35,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0178",
+    "patient": {
+      "patient_id": "P0178",
+      "name": "Dev Arora",
+      "age": 68,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D210",
+      "name": "Dr. Nisha Nair",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:39:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 8
+  },
+  {
+    "appointment_id": "APT0179",
+    "patient": {
+      "patient_id": "P0179",
+      "name": "Anika Kaur",
+      "age": 62,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D228",
+      "name": "Dr. Simran Reddy",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:56:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 650,
+    "booking_channel": "Phone"
+  },
+  {
+    "appointment_id": "APT0180",
+    "patient": {
+      "patient_id": "P0180",
+      "name": "Kavya Agarwal",
+      "age": 72,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D204",
+      "name": "Dr. Ananya Rao",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:13:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 41,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0181",
+    "patient": {
+      "patient_id": "P0181",
+      "name": "Saanvi Bhatia",
+      "age": 70,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D227",
+      "name": "Dr. Rahul Jain",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:30:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 65
+  },
+  {
+    "appointment_id": "APT0182",
+    "patient": {
+      "patient_id": "P0182",
+      "name": "Rahul Gill",
+      "age": 26,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D205",
+      "name": "Dr. Ishaan Malhotra",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:47:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 1000,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0183",
+    "patient": {
+      "patient_id": "P0183",
+      "name": "Aanya Tandon",
+      "age": 70,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D222",
+      "name": "Dr. Pooja Mishra",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:04:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Pending",
+    "consultation_fee": 800,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0184",
+    "patient": {
+      "patient_id": "P0184",
+      "name": "Diya Malhotra",
+      "age": 21,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D218",
+      "name": "Dr. Kiara Saxena",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:21:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 13,
+    "patient_rating": 3,
+    "patient_feedback": "The experience was average."
+  },
+  {
+    "appointment_id": "APT0185",
+    "patient": {
+      "patient_id": "P0185",
+      "name": "Nikhil Mishra",
+      "age": 19,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D212",
+      "name": "Dr. Ira Gupta",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:38:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 800,
+    "booking_channel": "Phone"
+  },
+  {
+    "appointment_id": "APT0186",
+    "patient": {
+      "patient_id": "P0186",
+      "name": "Tanvi Dutta",
+      "age": 80,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D205",
+      "name": "Dr. Ishaan Malhotra",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:55:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 51,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0187",
+    "patient": {
+      "patient_id": "P0187",
+      "name": "Pooja Khanna",
+      "age": 73,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D213",
+      "name": "Dr. Karan Arora",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:12:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 6
+  },
+  {
+    "appointment_id": "APT0188",
+    "patient": {
+      "patient_id": "P0188",
+      "name": "Akash Iyer",
+      "age": 23,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D209",
+      "name": "Dr. Arjun Sethi",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:29:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 800,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0189",
+    "patient": {
+      "patient_id": "P0189",
+      "name": "Kabir Bansal",
+      "age": 18,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D226",
+      "name": "Dr. Ishita Kaur",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:46:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 650,
+    "booking_channel": "Walk-in"
+  },
+  {
+    "appointment_id": "APT0190",
+    "patient": {
+      "patient_id": "P0190",
+      "name": "Rohan Jain",
+      "age": 31,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D201",
+      "name": "Dr. Aarav Mehta",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T12:03:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 20
+  },
+  {
+    "appointment_id": "APT0191",
+    "patient": {
+      "patient_id": "P0191",
+      "name": "Zoya Patel",
+      "age": 33,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D216",
+      "name": "Dr. Maya Joshi",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T12:20:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 61,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0192",
+    "patient": {
+      "patient_id": "P0192",
+      "name": "Aarav Sharma",
+      "age": 15,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D201",
+      "name": "Dr. Aarav Mehta",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:37:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 15,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0193",
+    "patient": {
+      "patient_id": "P0193",
+      "name": "Avni Sethi",
+      "age": 37,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D219",
+      "name": "Dr. Dev Iyer",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:54:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 51
+  },
+  {
+    "appointment_id": "APT0194",
+    "patient": {
+      "patient_id": "P0194",
+      "name": "Neha Das",
+      "age": 48,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D225",
+      "name": "Dr. Aman Patel",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:11:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 18,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0195",
+    "patient": {
+      "patient_id": "P0195",
+      "name": "Sara Verma",
+      "age": 11,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D215",
+      "name": "Dr. Aditya Ahuja",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:28:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 55,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0196",
+    "patient": {
+      "patient_id": "P0196",
+      "name": "Kunal Rao",
+      "age": 60,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D223",
+      "name": "Dr. Samar Kohli",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:45:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 43,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0197",
+    "patient": {
+      "patient_id": "P0197",
+      "name": "Aisha Reddy",
+      "age": 70,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D227",
+      "name": "Dr. Rahul Jain",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:02:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 15,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0198",
+    "patient": {
+      "patient_id": "P0198",
+      "name": "Ishita Gupta",
+      "age": 30,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D223",
+      "name": "Dr. Samar Kohli",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:19:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Pending",
+    "consultation_fee": 800,
+    "booking_channel": "Walk-in"
+  },
+  {
+    "appointment_id": "APT0199",
+    "patient": {
+      "patient_id": "P0199",
+      "name": "Rhea Nair",
+      "age": 8,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D203",
+      "name": "Dr. Kabir Sharma",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:36:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 15,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0200",
+    "patient": {
+      "patient_id": "P0200",
+      "name": "Yash Bose",
+      "age": 67,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D207",
+      "name": "Dr. Rohan Verma",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:53:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 16,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0201",
+    "patient": {
+      "patient_id": "P0201",
+      "name": "Mira Singh",
+      "age": 77,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D217",
+      "name": "Dr. Reyansh Gill",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:10:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 15
+  },
+  {
+    "appointment_id": "APT0202",
+    "patient": {
+      "patient_id": "P0202",
+      "name": "Arjun Chopra",
+      "age": 52,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D201",
+      "name": "Dr. Aarav Mehta",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:27:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 21,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0203",
+    "patient": {
+      "patient_id": "P0203",
+      "name": "Meera Saxena",
+      "age": 5,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D215",
+      "name": "Dr. Aditya Ahuja",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:44:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 18,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0204",
+    "patient": {
+      "patient_id": "P0204",
+      "name": "Samar Kapoor",
+      "age": 9,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D203",
+      "name": "Dr. Kabir Sharma",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:01:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 27,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0205",
+    "patient": {
+      "patient_id": "P0205",
+      "name": "Simran Ahuja",
+      "age": 43,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D219",
+      "name": "Dr. Dev Iyer",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:18:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 19,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0206",
+    "patient": {
+      "patient_id": "P0206",
+      "name": "Advait Menon",
+      "age": 57,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D206",
+      "name": "Dr. Diya Bhatia",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:35:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 26,
+    "patient_rating": 3,
+    "patient_feedback": "The consultation was satisfactory."
+  },
+  {
+    "appointment_id": "APT0207",
+    "patient": {
+      "patient_id": "P0207",
+      "name": "Ishaan Mehta",
+      "age": 78,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D207",
+      "name": "Dr. Rohan Verma",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:52:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 12
+  },
+  {
+    "appointment_id": "APT0208",
+    "patient": {
+      "patient_id": "P0208",
+      "name": "Pranav Joshi",
+      "age": 83,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D208",
+      "name": "Dr. Sana Khanna",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:09:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 63,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0209",
+    "patient": {
+      "patient_id": "P0209",
+      "name": "Vihaan Kohli",
+      "age": 71,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D215",
+      "name": "Dr. Aditya Ahuja",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:26:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 53,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0210",
+    "patient": {
+      "patient_id": "P0210",
+      "name": "Dev Arora",
+      "age": 35,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D224",
+      "name": "Dr. Riya Bose",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:43:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 55,
+    "patient_rating": 3
+  },
+  {
+    "appointment_id": "APT0211",
+    "patient": {
+      "patient_id": "P0211",
+      "name": "Anika Kaur",
+      "age": 5,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D226",
+      "name": "Dr. Ishita Kaur",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:00:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 34,
+    "patient_rating": 2,
+    "patient_feedback": "The process could have been smoother."
+  },
+  {
+    "appointment_id": "APT0212",
+    "patient": {
+      "patient_id": "P0212",
+      "name": "Kavya Agarwal",
+      "age": 32,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D223",
+      "name": "Dr. Samar Kohli",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:17:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 61,
+    "patient_rating": 5
+  },
+  {
+    "appointment_id": "APT0213",
+    "patient": {
+      "patient_id": "P0213",
+      "name": "Saanvi Bhatia",
+      "age": 19,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D206",
+      "name": "Dr. Diya Bhatia",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:34:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 19,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0214",
+    "patient": {
+      "patient_id": "P0214",
+      "name": "Rahul Gill",
+      "age": 56,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D222",
+      "name": "Dr. Pooja Mishra",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:51:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 47,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0215",
+    "patient": {
+      "patient_id": "P0215",
+      "name": "Aanya Tandon",
+      "age": 12,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D213",
+      "name": "Dr. Karan Arora",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:08:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 29,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0216",
+    "patient": {
+      "patient_id": "P0216",
+      "name": "Diya Malhotra",
+      "age": 78,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D212",
+      "name": "Dr. Ira Gupta",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:25:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 25,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0217",
+    "patient": {
+      "patient_id": "P0217",
+      "name": "Nikhil Mishra",
+      "age": 31,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D212",
+      "name": "Dr. Ira Gupta",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:42:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 800,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0218",
+    "patient": {
+      "patient_id": "P0218",
+      "name": "Tanvi Dutta",
+      "age": 50,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D210",
+      "name": "Dr. Nisha Nair",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:59:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 800,
+    "booking_channel": "Walk-in"
+  },
+  {
+    "appointment_id": "APT0219",
+    "patient": {
+      "patient_id": "P0219",
+      "name": "Pooja Khanna",
+      "age": 81,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D203",
+      "name": "Dr. Kabir Sharma",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:16:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 14
+  },
+  {
+    "appointment_id": "APT0220",
+    "patient": {
+      "patient_id": "P0220",
+      "name": "Akash Iyer",
+      "age": 28,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D205",
+      "name": "Dr. Ishaan Malhotra",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:33:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 64,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0221",
+    "patient": {
+      "patient_id": "P0221",
+      "name": "Kabir Bansal",
+      "age": 20,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D212",
+      "name": "Dr. Ira Gupta",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:50:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 800,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0222",
+    "patient": {
+      "patient_id": "P0222",
+      "name": "Rohan Jain",
+      "age": 55,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D228",
+      "name": "Dr. Simran Reddy",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T12:07:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 32
+  },
+  {
+    "appointment_id": "APT0223",
+    "patient": {
+      "patient_id": "P0223",
+      "name": "Zoya Patel",
+      "age": 41,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D220",
+      "name": "Dr. Aditi Das",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T12:24:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 48
+  },
+  {
+    "appointment_id": "APT0224",
+    "patient": {
+      "patient_id": "P0224",
+      "name": "Aarav Sharma",
+      "age": 66,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D202",
+      "name": "Dr. Meera Kapoor",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:41:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 49,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0225",
+    "patient": {
+      "patient_id": "P0225",
+      "name": "Avni Sethi",
+      "age": 19,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D215",
+      "name": "Dr. Aditya Ahuja",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:58:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 15,
+    "patient_rating": 2,
+    "patient_feedback": "The process could have been smoother."
+  },
+  {
+    "appointment_id": "APT0226",
+    "patient": {
+      "patient_id": "P0226",
+      "name": "Neha Das",
+      "age": 4,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D211",
+      "name": "Dr. Vivaan Chopra",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:15:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 20,
+    "patient_rating": 3
+  },
+  {
+    "appointment_id": "APT0227",
+    "patient": {
+      "patient_id": "P0227",
+      "name": "Sara Verma",
+      "age": 30,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D202",
+      "name": "Dr. Meera Kapoor",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:32:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 14,
+    "patient_rating": 3,
+    "patient_feedback": "The experience was average."
+  },
+  {
+    "appointment_id": "APT0228",
+    "patient": {
+      "patient_id": "P0228",
+      "name": "Kunal Rao",
+      "age": 21,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D206",
+      "name": "Dr. Diya Bhatia",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:49:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 64
+  },
+  {
+    "appointment_id": "APT0229",
+    "patient": {
+      "patient_id": "P0229",
+      "name": "Aisha Reddy",
+      "age": 75,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D209",
+      "name": "Dr. Arjun Sethi",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:06:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 42,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0230",
+    "patient": {
+      "patient_id": "P0230",
+      "name": "Ishita Gupta",
+      "age": 41,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D217",
+      "name": "Dr. Reyansh Gill",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:23:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 35,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0231",
+    "patient": {
+      "patient_id": "P0231",
+      "name": "Rhea Nair",
+      "age": 75,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D228",
+      "name": "Dr. Simran Reddy",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:40:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 60
+  },
+  {
+    "appointment_id": "APT0232",
+    "patient": {
+      "patient_id": "P0232",
+      "name": "Yash Bose",
+      "age": 58,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D219",
+      "name": "Dr. Dev Iyer",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:57:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 28,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0233",
+    "patient": {
+      "patient_id": "P0233",
+      "name": "Mira Singh",
+      "age": 49,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D212",
+      "name": "Dr. Ira Gupta",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:14:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 31,
+    "patient_rating": 2,
+    "patient_feedback": "The visit was below my expectations."
+  },
+  {
+    "appointment_id": "APT0234",
+    "patient": {
+      "patient_id": "P0234",
+      "name": "Arjun Chopra",
+      "age": 71,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D207",
+      "name": "Dr. Rohan Verma",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:31:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 59
+  },
+  {
+    "appointment_id": "APT0235",
+    "patient": {
+      "patient_id": "P0235",
+      "name": "Meera Saxena",
+      "age": 70,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D206",
+      "name": "Dr. Diya Bhatia",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:48:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 54,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0236",
+    "patient": {
+      "patient_id": "P0236",
+      "name": "Samar Kapoor",
+      "age": 16,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D225",
+      "name": "Dr. Aman Patel",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:05:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 10
+  },
+  {
+    "appointment_id": "APT0237",
+    "patient": {
+      "patient_id": "P0237",
+      "name": "Simran Ahuja",
+      "age": 50,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D208",
+      "name": "Dr. Sana Khanna",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:22:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 21
+  },
+  {
+    "appointment_id": "APT0238",
+    "patient": {
+      "patient_id": "P0238",
+      "name": "Advait Menon",
+      "age": 32,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D202",
+      "name": "Dr. Meera Kapoor",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:39:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 500,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0239",
+    "patient": {
+      "patient_id": "P0239",
+      "name": "Ishaan Mehta",
+      "age": 7,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D201",
+      "name": "Dr. Aarav Mehta",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:56:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 17,
+    "patient_rating": 2
+  },
+  {
+    "appointment_id": "APT0240",
+    "patient": {
+      "patient_id": "P0240",
+      "name": "Pranav Joshi",
+      "age": 24,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D218",
+      "name": "Dr. Kiara Saxena",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:13:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 49,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0241",
+    "patient": {
+      "patient_id": "P0241",
+      "name": "Vihaan Kohli",
+      "age": 80,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D217",
+      "name": "Dr. Reyansh Gill",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:30:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 12,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0242",
+    "patient": {
+      "patient_id": "P0242",
+      "name": "Dev Arora",
+      "age": 51,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D218",
+      "name": "Dr. Kiara Saxena",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:47:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 39,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0243",
+    "patient": {
+      "patient_id": "P0243",
+      "name": "Anika Kaur",
+      "age": 14,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D221",
+      "name": "Dr. Neel Singh",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:04:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 800,
+    "booking_channel": "Walk-in"
+  },
+  {
+    "appointment_id": "APT0244",
+    "patient": {
+      "patient_id": "P0244",
+      "name": "Kavya Agarwal",
+      "age": 37,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D202",
+      "name": "Dr. Meera Kapoor",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:21:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 44,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0245",
+    "patient": {
+      "patient_id": "P0245",
+      "name": "Saanvi Bhatia",
+      "age": 29,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D227",
+      "name": "Dr. Rahul Jain",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:38:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 27,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0246",
+    "patient": {
+      "patient_id": "P0246",
+      "name": "Rahul Gill",
+      "age": 71,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D217",
+      "name": "Dr. Reyansh Gill",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:55:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 700,
+    "booking_channel": "Phone"
+  },
+  {
+    "appointment_id": "APT0247",
+    "patient": {
+      "patient_id": "P0247",
+      "name": "Aanya Tandon",
+      "age": 29,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D216",
+      "name": "Dr. Maya Joshi",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:12:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Pending",
+    "consultation_fee": 600,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0248",
+    "patient": {
+      "patient_id": "P0248",
+      "name": "Diya Malhotra",
+      "age": 46,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D210",
+      "name": "Dr. Nisha Nair",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:29:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 800,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0249",
+    "patient": {
+      "patient_id": "P0249",
+      "name": "Nikhil Mishra",
+      "age": 25,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D207",
+      "name": "Dr. Rohan Verma",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:46:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 20,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0250",
+    "patient": {
+      "patient_id": "P0250",
+      "name": "Tanvi Dutta",
+      "age": 16,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D211",
+      "name": "Dr. Vivaan Chopra",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:03:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 12,
+    "patient_rating": 5
+  },
+  {
+    "appointment_id": "APT0251",
+    "patient": {
+      "patient_id": "P0251",
+      "name": "Pooja Khanna",
+      "age": 16,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D223",
+      "name": "Dr. Samar Kohli",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:20:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 40,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0252",
+    "patient": {
+      "patient_id": "P0252",
+      "name": "Akash Iyer",
+      "age": 21,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D208",
+      "name": "Dr. Sana Khanna",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:37:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 5,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0253",
+    "patient": {
+      "patient_id": "P0253",
+      "name": "Kabir Bansal",
+      "age": 45,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D204",
+      "name": "Dr. Ananya Rao",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:54:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 15
+  },
+  {
+    "appointment_id": "APT0254",
+    "patient": {
+      "patient_id": "P0254",
+      "name": "Rohan Jain",
+      "age": 38,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D206",
+      "name": "Dr. Diya Bhatia",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T12:11:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 48,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0255",
+    "patient": {
+      "patient_id": "P0255",
+      "name": "Zoya Patel",
+      "age": 73,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D203",
+      "name": "Dr. Kabir Sharma",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T12:28:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 27,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0256",
+    "patient": {
+      "patient_id": "P0256",
+      "name": "Aarav Sharma",
+      "age": 8,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D213",
+      "name": "Dr. Karan Arora",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:45:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 56,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0257",
+    "patient": {
+      "patient_id": "P0257",
+      "name": "Avni Sethi",
+      "age": 23,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D204",
+      "name": "Dr. Ananya Rao",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:02:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 33,
+    "patient_rating": 3,
+    "patient_feedback": "The experience was average."
+  },
+  {
+    "appointment_id": "APT0258",
+    "patient": {
+      "patient_id": "P0258",
+      "name": "Neha Das",
+      "age": 23,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D222",
+      "name": "Dr. Pooja Mishra",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:19:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 42,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0259",
+    "patient": {
+      "patient_id": "P0259",
+      "name": "Sara Verma",
+      "age": 61,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D219",
+      "name": "Dr. Dev Iyer",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:36:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 58,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0260",
+    "patient": {
+      "patient_id": "P0260",
+      "name": "Kunal Rao",
+      "age": 62,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D219",
+      "name": "Dr. Dev Iyer",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:53:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 12,
+    "patient_rating": 5
+  },
+  {
+    "appointment_id": "APT0261",
+    "patient": {
+      "patient_id": "P0261",
+      "name": "Aisha Reddy",
+      "age": 59,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D206",
+      "name": "Dr. Diya Bhatia",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:10:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 57,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0262",
+    "patient": {
+      "patient_id": "P0262",
+      "name": "Ishita Gupta",
+      "age": 47,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D204",
+      "name": "Dr. Ananya Rao",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:27:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 52
+  },
+  {
+    "appointment_id": "APT0263",
+    "patient": {
+      "patient_id": "P0263",
+      "name": "Rhea Nair",
+      "age": 22,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D209",
+      "name": "Dr. Arjun Sethi",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:44:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 800,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0264",
+    "patient": {
+      "patient_id": "P0264",
+      "name": "Yash Bose",
+      "age": 52,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D225",
+      "name": "Dr. Aman Patel",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:01:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 61,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0265",
+    "patient": {
+      "patient_id": "P0265",
+      "name": "Mira Singh",
+      "age": 2,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D228",
+      "name": "Dr. Simran Reddy",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:18:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 45,
+    "patient_rating": 3,
+    "patient_feedback": "The consultation was satisfactory."
+  },
+  {
+    "appointment_id": "APT0266",
+    "patient": {
+      "patient_id": "P0266",
+      "name": "Arjun Chopra",
+      "age": 9,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D201",
+      "name": "Dr. Aarav Mehta",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:35:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 45,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0267",
+    "patient": {
+      "patient_id": "P0267",
+      "name": "Meera Saxena",
+      "age": 11,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D204",
+      "name": "Dr. Ananya Rao",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:52:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 29,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0268",
+    "patient": {
+      "patient_id": "P0268",
+      "name": "Samar Kapoor",
+      "age": 11,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D210",
+      "name": "Dr. Nisha Nair",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:09:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 800,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0269",
+    "patient": {
+      "patient_id": "P0269",
+      "name": "Simran Ahuja",
+      "age": 68,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D205",
+      "name": "Dr. Ishaan Malhotra",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:26:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 36,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0270",
+    "patient": {
+      "patient_id": "P0270",
+      "name": "Advait Menon",
+      "age": 40,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D205",
+      "name": "Dr. Ishaan Malhotra",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:43:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 25,
+    "patient_rating": 2
+  },
+  {
+    "appointment_id": "APT0271",
+    "patient": {
+      "patient_id": "P0271",
+      "name": "Ishaan Mehta",
+      "age": 43,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D225",
+      "name": "Dr. Aman Patel",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:00:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 24,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0272",
+    "patient": {
+      "patient_id": "P0272",
+      "name": "Pranav Joshi",
+      "age": 5,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D214",
+      "name": "Dr. Tara Menon",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:17:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 39,
+    "patient_rating": 5,
+    "patient_feedback": "Very helpful and professional experience."
+  },
+  {
+    "appointment_id": "APT0273",
+    "patient": {
+      "patient_id": "P0273",
+      "name": "Vihaan Kohli",
+      "age": 10,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D202",
+      "name": "Dr. Meera Kapoor",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:34:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 17,
+    "patient_rating": 2,
+    "patient_feedback": "The process could have been smoother."
+  },
+  {
+    "appointment_id": "APT0274",
+    "patient": {
+      "patient_id": "P0274",
+      "name": "Dev Arora",
+      "age": 20,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D207",
+      "name": "Dr. Rohan Verma",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T08:51:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 55,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0275",
+    "patient": {
+      "patient_id": "P0275",
+      "name": "Anika Kaur",
+      "age": 16,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D203",
+      "name": "Dr. Kabir Sharma",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:08:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 29,
+    "patient_rating": 2,
+    "patient_feedback": "The process could have been smoother."
+  },
+  {
+    "appointment_id": "APT0276",
+    "patient": {
+      "patient_id": "P0276",
+      "name": "Kavya Agarwal",
+      "age": 37,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D201",
+      "name": "Dr. Aarav Mehta",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:25:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 44,
+    "patient_rating": 5
+  },
+  {
+    "appointment_id": "APT0277",
+    "patient": {
+      "patient_id": "P0277",
+      "name": "Saanvi Bhatia",
+      "age": 84,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D214",
+      "name": "Dr. Tara Menon",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:42:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 600,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0278",
+    "patient": {
+      "patient_id": "P0278",
+      "name": "Rahul Gill",
+      "age": 19,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D213",
+      "name": "Dr. Karan Arora",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T09:59:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 36
+  },
+  {
+    "appointment_id": "APT0279",
+    "patient": {
+      "patient_id": "P0279",
+      "name": "Aanya Tandon",
+      "age": 57,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D212",
+      "name": "Dr. Ira Gupta",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:16:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 800,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0280",
+    "patient": {
+      "patient_id": "P0280",
+      "name": "Diya Malhotra",
+      "age": 17,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D225",
+      "name": "Dr. Aman Patel",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:33:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 650,
+    "booking_channel": "Phone"
+  },
+  {
+    "appointment_id": "APT0281",
+    "patient": {
+      "patient_id": "P0281",
+      "name": "Nikhil Mishra",
+      "age": 54,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D223",
+      "name": "Dr. Samar Kohli",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T10:50:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 17,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0282",
+    "patient": {
+      "patient_id": "P0282",
+      "name": "Tanvi Dutta",
+      "age": 58,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D220",
+      "name": "Dr. Aditi Das",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:07:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 700,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 51,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0283",
+    "patient": {
+      "patient_id": "P0283",
+      "name": "Pooja Khanna",
+      "age": 63,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D224",
+      "name": "Dr. Riya Bose",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:24:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 57
+  },
+  {
+    "appointment_id": "APT0284",
+    "patient": {
+      "patient_id": "P0284",
+      "name": "Akash Iyer",
+      "age": 73,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D228",
+      "name": "Dr. Simran Reddy",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:41:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 17,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0285",
+    "patient": {
+      "patient_id": "P0285",
+      "name": "Kabir Bansal",
+      "age": 19,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D213",
+      "name": "Dr. Karan Arora",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T11:58:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 61
+  },
+  {
+    "appointment_id": "APT0286",
+    "patient": {
+      "patient_id": "P0286",
+      "name": "Rohan Jain",
+      "age": 40,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D219",
+      "name": "Dr. Dev Iyer",
+      "specialization": "Dermatology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T12:15:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Pending",
+    "consultation_fee": 700,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0287",
+    "patient": {
+      "patient_id": "P0287",
+      "name": "Zoya Patel",
+      "age": 33,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D224",
+      "name": "Dr. Riya Bose",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:32:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 800,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0288",
+    "patient": {
+      "patient_id": "P0288",
+      "name": "Aarav Sharma",
+      "age": 51,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D210",
+      "name": "Dr. Nisha Nair",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T03:49:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 800,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0289",
+    "patient": {
+      "patient_id": "P0289",
+      "name": "Avni Sethi",
+      "age": 45,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D221",
+      "name": "Dr. Neel Singh",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:06:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 25,
+    "patient_rating": 4
+  },
+  {
+    "appointment_id": "APT0290",
+    "patient": {
+      "patient_id": "P0290",
+      "name": "Neha Das",
+      "age": 46,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D214",
+      "name": "Dr. Tara Menon",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:23:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 44,
+    "patient_rating": 3,
+    "patient_feedback": "The experience was average."
+  },
+  {
+    "appointment_id": "APT0291",
+    "patient": {
+      "patient_id": "P0291",
+      "name": "Sara Verma",
+      "age": 24,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D206",
+      "name": "Dr. Diya Bhatia",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:40:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 1000,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 29
+  },
+  {
+    "appointment_id": "APT0292",
+    "patient": {
+      "patient_id": "P0292",
+      "name": "Kunal Rao",
+      "age": 82,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D203",
+      "name": "Dr. Kabir Sharma",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T04:57:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 26,
+    "patient_rating": 1
+  },
+  {
+    "appointment_id": "APT0293",
+    "patient": {
+      "patient_id": "P0293",
+      "name": "Aisha Reddy",
+      "age": 2,
+      "city": "Faridabad"
+    },
+    "doctor": {
+      "doctor_id": "D203",
+      "name": "Dr. Kabir Sharma",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:14:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 500,
+    "booking_channel": "Online"
+  },
+  {
+    "appointment_id": "APT0294",
+    "patient": {
+      "patient_id": "P0294",
+      "name": "Ishita Gupta",
+      "age": 36,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D225",
+      "name": "Dr. Aman Patel",
+      "specialization": "ENT"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:31:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 650,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 32,
+    "patient_rating": 5,
+    "patient_feedback": "Excellent consultation and clear guidance."
+  },
+  {
+    "appointment_id": "APT0295",
+    "patient": {
+      "patient_id": "P0295",
+      "name": "Rhea Nair",
+      "age": 5,
+      "city": "Gurugram"
+    },
+    "doctor": {
+      "doctor_id": "D221",
+      "name": "Dr. Neel Singh",
+      "specialization": "Gynaecology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T05:48:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Walk-in",
+    "waiting_time_minutes": 63,
+    "patient_rating": 4,
+    "patient_feedback": "A good and helpful consultation."
+  },
+  {
+    "appointment_id": "APT0296",
+    "patient": {
+      "patient_id": "P0296",
+      "name": "Yash Bose",
+      "age": 63,
+      "city": "Delhi"
+    },
+    "doctor": {
+      "doctor_id": "D208",
+      "name": "Dr. Sana Khanna",
+      "specialization": "Cardiology"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:05:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Pending",
+    "consultation_fee": 1000,
+    "booking_channel": "Phone"
+  },
+  {
+    "appointment_id": "APT0297",
+    "patient": {
+      "patient_id": "P0297",
+      "name": "Mira Singh",
+      "age": 53,
+      "city": "Rohtak"
+    },
+    "doctor": {
+      "doctor_id": "D203",
+      "name": "Dr. Kabir Sharma",
+      "specialization": "General Medicine"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:22:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 500,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 50,
+    "patient_rating": 5
+  },
+  {
+    "appointment_id": "APT0298",
+    "patient": {
+      "patient_id": "P0298",
+      "name": "Arjun Chopra",
+      "age": 48,
+      "city": "Sonipat"
+    },
+    "doctor": {
+      "doctor_id": "D209",
+      "name": "Dr. Arjun Sethi",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:39:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 800,
+    "booking_channel": "Online",
+    "waiting_time_minutes": 24,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0299",
+    "patient": {
+      "patient_id": "P0299",
+      "name": "Meera Saxena",
+      "age": 33,
+      "city": "Noida"
+    },
+    "doctor": {
+      "doctor_id": "D214",
+      "name": "Dr. Tara Menon",
+      "specialization": "Paediatrics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T06:56:00Z"
+    },
+    "appointment_type": "New",
+    "appointment_status": "Completed",
+    "consultation_fee": 600,
+    "booking_channel": "Phone",
+    "waiting_time_minutes": 40,
+    "patient_rating": 4,
+    "patient_feedback": "The doctor explained things clearly."
+  },
+  {
+    "appointment_id": "APT0300",
+    "patient": {
+      "patient_id": "P0300",
+      "name": "Samar Kapoor",
+      "age": 39,
+      "city": "Ghaziabad"
+    },
+    "doctor": {
+      "doctor_id": "D210",
+      "name": "Dr. Nisha Nair",
+      "specialization": "Orthopaedics"
+    },
+    "appointment_date": {
+      "$date": "2026-12-12T07:13:00Z"
+    },
+    "appointment_type": "Follow-up",
+    "appointment_status": "Cancelled",
+    "consultation_fee": 800,
+    "booking_channel": "Phone"
+  }
+]
