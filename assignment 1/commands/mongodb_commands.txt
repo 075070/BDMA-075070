@@ -1,0 +1,150 @@
+MongoDB Commands and Queries
+==============================
+
+Database: HospitalManagementDB
+Collection: HospitalAppointments
+
+IMPORTANT
+---------
+These are commands to run in mongosh (available in MongoDB Compass through
+the embedded Mongosh panel). They have NOT been executed in Compass yet.
+Do not treat the output document as a captured execution result.
+
+1. Select database and collection
+---------------------------------
+use HospitalManagementDB
+
+2. Check document count
+-----------------------
+db.HospitalAppointments.countDocuments({})
+
+3. Preview sample documents
+---------------------------
+db.HospitalAppointments.find().limit(5).pretty()
+
+4. Check appointment status distribution
+-----------------------------------------
+db.HospitalAppointments.aggregate([
+  {
+    $group: {
+      _id: "$appointment_status",
+      total_appointments: { $sum: 1 }
+    }
+  },
+  { $sort: { _id: 1 } }
+])
+
+5. Department-wise appointment count
+-------------------------------------
+db.HospitalAppointments.aggregate([
+  {
+    $group: {
+      _id: "$doctor.specialization",
+      total_appointments: { $sum: 1 }
+    }
+  },
+  { $sort: { total_appointments: -1 } }
+])
+
+6. Average waiting time by department (completed appointments)
+---------------------------------------------------------------
+db.HospitalAppointments.aggregate([
+  { $match: { appointment_status: "Completed" } },
+  {
+    $group: {
+      _id: "$doctor.specialization",
+      average_waiting_time: { $avg: "$waiting_time_minutes" },
+      completed_appointments: { $sum: 1 }
+    }
+  },
+  { $sort: { average_waiting_time: -1 } }
+])
+
+7. Booking channel usage
+-----------------------
+db.HospitalAppointments.aggregate([
+  {
+    $group: {
+      _id: "$booking_channel",
+      total_bookings: { $sum: 1 }
+    }
+  },
+  { $sort: { total_bookings: -1 } }
+])
+
+8. Average consultation fee by department
+-----------------------------------------
+db.HospitalAppointments.aggregate([
+  {
+    $group: {
+      _id: "$doctor.specialization",
+      average_fee: { $avg: "$consultation_fee" },
+      minimum_fee: { $min: "$consultation_fee" },
+      maximum_fee: { $max: "$consultation_fee" }
+    }
+  },
+  { $sort: { average_fee: -1 } }
+])
+
+9. Patient experience: average rating by department
+---------------------------------------------------
+db.HospitalAppointments.aggregate([
+  { $match: { patient_rating: { $exists: true, $ne: null } } },
+  {
+    $group: {
+      _id: "$doctor.specialization",
+      average_rating: { $avg: "$patient_rating" },
+      ratings_recorded: { $sum: 1 }
+    }
+  },
+  { $sort: { average_rating: -1 } }
+])
+
+10. Find appointments with long waiting times (over 45 minutes)
+---------------------------------------------------------------
+db.HospitalAppointments.find({
+  appointment_status: "Completed",
+  waiting_time_minutes: { $gt: 45 }
+}).sort({ waiting_time_minutes: -1 })
+
+11. List pending appointments
+-----------------------------
+db.HospitalAppointments.find({
+  appointment_status: "Pending"
+}).sort({ appointment_date: 1 })
+
+12. Check duplicate appointment IDs
+-----------------------------------
+db.HospitalAppointments.aggregate([
+  {
+    $group: {
+      _id: "$appointment_id",
+      occurrences: { $sum: 1 }
+    }
+  },
+  { $match: { occurrences: { $gt: 1 } } }
+])
+
+13. Create unique appointment ID index
+---------------------------------------
+db.HospitalAppointments.createIndex(
+  { appointment_id: 1 },
+  { unique: true }
+)
+
+14. Create patient ID index
+---------------------------
+db.HospitalAppointments.createIndex(
+  { "patient.patient_id": 1 },
+  { unique: true }
+)
+
+15. Create doctor ID index
+--------------------------
+db.HospitalAppointments.createIndex(
+  { "doctor.doctor_id": 1 }
+)
+
+Note: The unique patient ID index is appropriate for this specific dataset
+because each patient has exactly one appointment. A multi-visit dataset
+would require a non-unique patient ID index instead.
