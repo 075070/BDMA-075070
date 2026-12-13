@@ -66,7 +66,7 @@ def main():
       "- Report sales without CustomerID before interpreting customer segments.",
       "- Repeat means two or more distinct invoices in the observed period; it is not a prediction.",
       "- The dataset is historical and observational; do not make causal claims."]
-    out=ROOT/"outputs"/"results.md"
+    out=ROOT/"outputs"/"mongodb_execution_outputs.md"
     out.parent.mkdir(parents=True,exist_ok=True)
     out.write_text("\n".join(lines)+"\n",encoding="utf-8")
     print("Actual results written to",out)
