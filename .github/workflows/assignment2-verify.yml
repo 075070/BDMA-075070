@@ -1,38 +1,14 @@
-name: Assignment 2 — MongoDB and Dashboard Verification
+name: Assignment 2 — MongoDB Atlas Verification
 
 on:
-  push:
-    paths:
-      - "assignment 2/scripts/**"
-      - "assignment 2/dashboard/**"
-      - "assignment 2/problem_1_product_performance/queries.txt"
-      - "assignment 2/problem_2_customer_behaviour/queries.txt"
-      - "assignment 2/requirements.txt"
-      - ".github/workflows/assignment2-verify.yml"
   workflow_dispatch:
 
-concurrency:
-  group: assignment2-verification
-  cancel-in-progress: false
-
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  verify:
-    if: github.actor != 'github-actions[bot]'
+  verify-atlas:
     runs-on: ubuntu-latest
-    services:
-      mongodb:
-        image: mongo:7.0
-        ports:
-          - 27017:27017
-        options: >-
-          --health-cmd "mongosh --eval 'db.adminCommand({ ping: 1 })'"
-          --health-interval 10s
-          --health-timeout 5s
-          --health-retries 10
-
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -41,75 +17,51 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-          cache: "pip"
 
-      - name: Install project dependencies
+      - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r "assignment 2/requirements.txt"
-          pip install playwright
 
-      - name: Prepare and validate official UCI dataset
-        working-directory: assignment 2
+      - name: Check Atlas secret is configured
         env:
-          MONGODB_URI: mongodb://localhost:27017
+          MONGODB_URI: ${{ secrets.MONGODB_URI }}
+        run: |
+          if [ -z "$MONGODB_URI" ]; then
+            echo "::error::Add the Atlas connection string as repository secret MONGODB_URI before running this workflow."
+            exit 1
+          fi
+
+      - name: Download and prepare the UCI dataset
+        working-directory: assignment 2
         run: python scripts/download_and_prepare.py
 
-      - name: Import dataset into temporary MongoDB service
+      - name: Import cleaned records into MongoDB Atlas
         working-directory: assignment 2
         env:
-          MONGODB_URI: mongodb://localhost:27017
+          MONGODB_URI: ${{ secrets.MONGODB_URI }}
         run: python scripts/import_to_mongodb.py
 
-      - name: Execute MongoDB aggregation analysis
+      - name: Run and reconcile MongoDB Atlas aggregation queries
         working-directory: assignment 2
         env:
-          MONGODB_URI: mongodb://localhost:27017
+          MONGODB_URI: ${{ secrets.MONGODB_URI }}
         run: python scripts/run_analysis.py
 
-      - name: Install Chromium for dashboard screenshot
-        run: python -m playwright install --with-deps chromium
-
-      - name: Launch dashboard and capture browser evidence
-        working-directory: assignment 2
-        run: |
-          streamlit run dashboard/dashboard.py --server.headless true --server.port 8501 > /tmp/streamlit.log 2>&1 &
-          echo $! > /tmp/streamlit.pid
-          for i in $(seq 1 60); do
-            if curl -fsS http://127.0.0.1:8501/_stcore/health >/dev/null; then break; fi
-            sleep 2
-          done
-          curl -fsS http://127.0.0.1:8501/_stcore/health
-          python dashboard/capture_dashboard.py
-
-      - name: Save verified evidence to repository
+      - name: Package reproducible Atlas evidence
         run: |
           cp "assignment 2/data/processed/quality_report.json" "assignment 2/outputs/quality_report.json"
           cp "assignment 2/data/processed/quality_report.md" "assignment 2/outputs/quality_report.md"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "assignment 2/outputs/mongodb_execution_outputs.md" \
-                  "assignment 2/outputs/problem_1_product_performance_results.md" \
-                  "assignment 2/outputs/problem_2_customer_behaviour_results.md" \
-                  "assignment 2/outputs/quality_report.json" \
-                  "assignment 2/outputs/quality_report.md" \
-                  "assignment 2/outputs/dashboard_screenshot.png"
-          if ! git diff --cached --quiet; then
-            git commit -m "Add verified MongoDB results and dashboard evidence"
-            git pull --rebase origin "${GITHUB_REF_NAME}"
-            git push
-          fi
 
-      - name: Upload verification artifacts
+      - name: Upload Atlas execution evidence
         uses: actions/upload-artifact@v4
         with:
-          name: assignment-2-verification-evidence
+          name: assignment-2-atlas-verification
           path: |
             assignment 2/outputs/mongodb_execution_outputs.md
             assignment 2/outputs/problem_1_product_performance_results.md
             assignment 2/outputs/problem_2_customer_behaviour_results.md
             assignment 2/outputs/quality_report.json
             assignment 2/outputs/quality_report.md
-            assignment 2/outputs/dashboard_screenshot.png
           if-no-files-found: error
           retention-days: 30
