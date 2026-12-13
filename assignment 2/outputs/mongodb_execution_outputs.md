@@ -21,7 +21,6 @@ Positive sale means InvoiceNo does not begin with C, Quantity is greater than ze
 | Measure | Expected value |
 |---|---:|
 | Positive sales lines | 524,878 |
-| Units sold | 5,607,? |
 | Positive sales value | £10,642,110.80 |
 | Distinct product codes | 3,812 |
 
