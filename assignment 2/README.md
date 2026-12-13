@@ -20,20 +20,24 @@ Python 3.10+:
 
     pip install -r requirements.txt
     python scripts/download_and_prepare.py
-    export MONGODB_URI='mongodb://localhost:27017'
+    export MONGODB_URI='mongodb+srv://<db_user>:<password>@<cluster-host>/'
     python scripts/import_to_mongodb.py
     python scripts/run_analysis.py
     streamlit run dashboard/dashboard.py
 
-Windows PowerShell: use $env:MONGODB_URI instead of export.
+Windows PowerShell: use $env:MONGODB_URI instead of export. Use your Atlas connection string; do not use a local MongoDB URI for the submitted Atlas run.
 
-Database: OnlineRetailDB. Collection: online_retail_clean. Import replaces this collection; do not use it if it contains unrelated data. Never commit database credentials.
+Database: OnlineRetailDB. Collection: online_retail_clean. The importer clears and reloads documents in this dedicated collection but preserves the collection itself for Atlas Charts. Do not use it for unrelated data. Never commit database credentials.
 
-## Automated execution verification
+## MongoDB Atlas execution and dashboard
 
-The repository includes a GitHub Actions workflow at `.github/workflows/assignment2-verify.yml`. It starts a temporary MongoDB 7 service, downloads and prepares the official UCI workbook, imports the cleaned invoice-line documents, executes the MongoDB aggregation pipelines, starts the Streamlit dashboard and captures a browser screenshot. The workflow saves its generated evidence in `outputs/` and uploads a downloadable run artifact.
+The submitted database target is **MongoDB Atlas**, not a temporary local or GitHub-hosted MongoDB server. Add your Atlas connection string as a GitHub repository Actions secret named `MONGODB_URI` (Settings → Secrets and variables → Actions → New repository secret). Do not place credentials in this repository or in chat.
 
-Open the repository's **Actions** tab and select **Assignment 2 — MongoDB and Dashboard Verification** to inspect the run status and logs. A passing run is required before treating the automated MongoDB and dashboard execution evidence as verified. The temporary CI database is not the user's personal MongoDB instance.
+The workflow `.github/workflows/assignment2-verify.yml` is manual-only. After configuring the secret and Atlas Network Access, run **Actions → Assignment 2 — MongoDB Atlas Verification → Run workflow**. It downloads and prepares the UCI source, imports into Atlas, reconciles the imported count, checks customer ID types, executes both MongoDB analysis pipelines and uploads the actual result files.
+
+The official dashboard is one **MongoDB Atlas Charts** dashboard backed by `OnlineRetailDB.online_retail_clean`. Follow `dashboard/atlas_charts_setup.md` to connect the collection and create the six visualizations. The Streamlit script is only an optional local preview, not the Atlas dashboard. Capture screenshots from Atlas Charts for the final submission.
+
+A successful GitHub run requires a valid `MONGODB_URI`, an accessible Atlas cluster, a database user with write permission on `OnlineRetailDB`, and network access for the GitHub runner. The workflow is intentionally not triggered by ordinary pushes, so code edits do not repeatedly fail before the Atlas secret is configured.
 
 ## Quality and analysis rules
 Cancellation and negative-quantity rows are retained and flagged, but excluded from positive-sales analysis. Missing CustomerID is retained but excluded from customer attribution; its sales value must be reported. Exact duplicate source rows are removed and counted. Extreme values are investigated and retained unless a source error is established. Product costs, margin, stock levels and promotion spend are unavailable. All outputs must be generated from the downloaded workbook and MongoDB; no illustrative values should be presented as actual.
