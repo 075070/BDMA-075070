@@ -29,6 +29,12 @@ Windows PowerShell: use $env:MONGODB_URI instead of export.
 
 Database: OnlineRetailDB. Collection: online_retail_clean. Import replaces this collection; do not use it if it contains unrelated data. Never commit database credentials.
 
+## Automated execution verification
+
+The repository includes a GitHub Actions workflow at `.github/workflows/assignment2-verify.yml`. It starts a temporary MongoDB 7 service, downloads and prepares the official UCI workbook, imports the cleaned invoice-line documents, executes the MongoDB aggregation pipelines, starts the Streamlit dashboard and captures a browser screenshot. The workflow saves its generated evidence in `outputs/` and uploads a downloadable run artifact.
+
+Open the repository's **Actions** tab and select **Assignment 2 — MongoDB and Dashboard Verification** to inspect the run status and logs. A passing run is required before treating the automated MongoDB and dashboard execution evidence as verified. The temporary CI database is not the user's personal MongoDB instance.
+
 ## Quality and analysis rules
 Cancellation and negative-quantity rows are retained and flagged, but excluded from positive-sales analysis. Missing CustomerID is retained but excluded from customer attribution; its sales value must be reported. Exact duplicate source rows are removed and counted. Extreme values are investigated and retained unless a source error is established. Product costs, margin, stock levels and promotion spend are unavailable. All outputs must be generated from the downloaded workbook and MongoDB; no illustrative values should be presented as actual.
 
