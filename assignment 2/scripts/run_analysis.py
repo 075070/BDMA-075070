@@ -53,7 +53,8 @@ def main():
       {"$project":{"_id":0,"customerID":"$_id","salesValueGBP":1,"unitsPurchased":1,"invoiceCount":{"$size":"$invoices"}}},
       {"$sort":{"salesValueGBP":-1}},{"$limit":20}]
     result={"collection_count":col.count_documents({}),"positive_sales_reconciliation":list(col.aggregate(reconcile)),
-      "top_20_products":list(col.aggregate(products)),"product_concentration":list(col.aggregate(concentration)),\n      "monthly_sales":list(col.aggregate(monthly)),"customer_id_coverage":list(col.aggregate(coverage)),
+      "top_20_products":list(col.aggregate(products)),"product_concentration":list(col.aggregate(concentration)),
+      "monthly_sales":list(col.aggregate(monthly)),"customer_id_coverage":list(col.aggregate(coverage)),
       "one_time_vs_repeat":list(col.aggregate(segments)),"top_20_customers":list(col.aggregate(top_customers))}
     lines=["# Actual MongoDB Results","",f"Generated UTC: {datetime.now(timezone.utc).isoformat()}",
       "Database: OnlineRetailDB","Collection: online_retail_clean",
