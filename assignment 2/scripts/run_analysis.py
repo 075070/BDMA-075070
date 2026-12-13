@@ -26,6 +26,19 @@ def main():
       {"$group":{"_id":"$StockCode","description":{"$first":"$Description"},"salesValueGBP":{"$sum":"$LineSalesGBP"},"unitsSold":{"$sum":"$Quantity"},"invoices":{"$addToSet":"$InvoiceNo"}}},
       {"$project":{"_id":0,"stockCode":"$_id","description":1,"salesValueGBP":1,"unitsSold":1,"invoiceCount":{"$size":"$invoices"}}},
       {"$sort":{"salesValueGBP":-1}},{"$limit":20}]
+    concentration=[{"$match":{"IsPositiveSale":True}},
+      {"$group":{"_id":"$StockCode","salesValueGBP":{"$sum":"$LineSalesGBP"}}},
+      {"$setWindowFields":{"sortBy":{"salesValueGBP":-1,"_id":1},"output":{"cumulativeSalesGBP":{"$sum":"$salesValueGBP","window":{"documents":["unbounded","current"]}}}}},
+      {"$group":{"_id":None,"totalSalesGBP":{"$sum":"$salesValueGBP"},"rows":{"$push":{"stockCode":"$_id","salesValueGBP":"$salesValueGBP","cumulativeSalesGBP":"$cumulativeSalesGBP"}}}},
+      {"$unwind":"$rows"},
+      {"$project":{"_id":0,"stockCode":"$rows.stockCode","salesValueGBP":"$rows.salesValueGBP",
+        "contributionPct":{"$multiply":[{"$divide":["$rows.salesValueGBP","$totalSalesGBP"]},100]},
+        "cumulativeContributionPct":{"$multiply":[{"$divide":["$rows.cumulativeSalesGBP","$totalSalesGBP"]},100]}}},
+      {"$sort":{"salesValueGBP":-1}},{"$limit":20}]
+    monthly=[{"$match":{"IsPositiveSale":True}},
+      {"$group":{"_id":{"$dateToString":{"format":"%Y-%m","date":"$InvoiceDate"}},
+        "salesValueGBP":{"$sum":"$LineSalesGBP"},"unitsSold":{"$sum":"$Quantity"},"salesLines":{"$sum":1}}},
+      {"$sort":{"_id":1}}]
     coverage=[{"$match":{"IsPositiveSale":True}},
       {"$group":{"_id":{"$cond":[{"$and":[{"$ne":["$CustomerID",None]},{"$ne":["$CustomerID",""]}]},"Identified customer","CustomerID missing"]},
       "salesLines":{"$sum":1},"salesValueGBP":{"$sum":"$LineSalesGBP"}}},{"$sort":{"_id":1}}]
@@ -40,7 +53,7 @@ def main():
       {"$project":{"_id":0,"customerID":"$_id","salesValueGBP":1,"unitsPurchased":1,"invoiceCount":{"$size":"$invoices"}}},
       {"$sort":{"salesValueGBP":-1}},{"$limit":20}]
     result={"collection_count":col.count_documents({}),"positive_sales_reconciliation":list(col.aggregate(reconcile)),
-      "top_20_products":list(col.aggregate(products)),"customer_id_coverage":list(col.aggregate(coverage)),
+      "top_20_products":list(col.aggregate(products)),"product_concentration":list(col.aggregate(concentration)),\n      "monthly_sales":list(col.aggregate(monthly)),"customer_id_coverage":list(col.aggregate(coverage)),
       "one_time_vs_repeat":list(col.aggregate(segments)),"top_20_customers":list(col.aggregate(top_customers))}
     lines=["# Actual MongoDB Results","",f"Generated UTC: {datetime.now(timezone.utc).isoformat()}",
       "Database: OnlineRetailDB","Collection: online_retail_clean",
