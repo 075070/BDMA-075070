@@ -1,0 +1,34 @@
+use OnlineRetailDB
+
+// Q1: Positive sales with and without customer attribution.
+db.online_retail_clean.aggregate([
+ {$match:{IsPositiveSale:true}},
+ {$group:{_id:{$cond:[{$and:[{$ne:["$CustomerID",null]},{$ne:["$CustomerID",""]}]},"Identified customer","CustomerID missing"]},salesLines:{$sum:1},salesValueGBP:{$sum:"$LineSalesGBP"}}},
+ {$sort:{_id:1}}
+])
+
+// Q2: Purchase frequency and value per identified customer.
+db.online_retail_clean.aggregate([
+ {$match:{IsPositiveSale:true,CustomerID:{$nin:[null,""]}}},
+ {$group:{_id:"$CustomerID",salesValueGBP:{$sum:"$LineSalesGBP"},unitsPurchased:{$sum:"$Quantity"},invoices:{$addToSet:"$InvoiceNo"}}},
+ {$project:{_id:0,customerID:"$_id",salesValueGBP:1,unitsPurchased:1,invoiceCount:{$size:"$invoices"},customerType:{$cond:[{$gte:[{$size:"$invoices"},2]},"Repeat","One-time"]}}},
+ {$sort:{salesValueGBP:-1}}
+])
+
+// Q3: Compare one-time and repeat customer groups.
+db.online_retail_clean.aggregate([
+ {$match:{IsPositiveSale:true,CustomerID:{$nin:[null,""]}}},
+ {$group:{_id:"$CustomerID",salesValueGBP:{$sum:"$LineSalesGBP"},invoices:{$addToSet:"$InvoiceNo"}}},
+ {$project:{salesValueGBP:1,invoiceCount:{$size:"$invoices"}}},
+ {$set:{customerType:{$cond:[{$gte:["$invoiceCount",2]},"Repeat","One-time"]}}},
+ {$group:{_id:"$customerType",customerCount:{$sum:1},salesValueGBP:{$sum:"$salesValueGBP"},averageSalesPerCustomerGBP:{$avg:"$salesValueGBP"}}},
+ {$sort:{_id:1}}
+])
+
+// Q4: Top 20 identified customers.
+db.online_retail_clean.aggregate([
+ {$match:{IsPositiveSale:true,CustomerID:{$nin:[null,""]}}},
+ {$group:{_id:"$CustomerID",salesValueGBP:{$sum:"$LineSalesGBP"},unitsPurchased:{$sum:"$Quantity"},invoices:{$addToSet:"$InvoiceNo"}}},
+ {$project:{_id:0,customerID:"$_id",salesValueGBP:1,unitsPurchased:1,invoiceCount:{$size:"$invoices"}}},
+ {$sort:{salesValueGBP:-1}},{$limit:20}
+])
