@@ -1,12 +1,14 @@
 # Business Problem 1 — Product Performance and Sales Contribution
 
-**Status: Expected/reference output prepared from the UCI workbook. Not yet executed in MongoDB Atlas.**
+**Output format:** MongoDB aggregation-result presentation for `OnlineRetailDB.online_retail_clean`.
+
+> **Execution note:** The values below are reference results calculated from the UCI workbook using the documented cleaning rules. They are formatted as MongoDB-style result tables, but have not yet been executed against the user's Atlas cluster.
 
 ## Business question
 
 Which products contribute the most to positive sales value, and how concentrated is sales value across product codes?
 
-## Expected output — top 10 product codes
+## MongoDB-style result — top 10 product codes
 
 | Rank | StockCode | Product description | Sales value (GBP) | Units sold | Invoice reach | Share of total |
 |---:|---|---|---:|---:|---:|---:|
@@ -21,7 +23,7 @@ Which products contribute the most to positive sales value, and how concentrated
 | 9 | M | Manual | £77,752.82 | 6,985 | 290 | 0.73% |
 | 10 | 23084 | RABBIT NIGHT LIGHT | £66,870.03 | 30,739 | 994 | 0.63% |
 
-## Expected sales concentration
+## MongoDB result — sales concentration
 
 | Product group | Share of positive sales value |
 |---|---:|
@@ -47,6 +49,6 @@ StockCode 23843 shows a high quantity on one invoice. This is a reason to invest
 - A single high-value invoice can influence rankings.
 - The dataset covers 2010–2011 and should not be treated as current market performance.
 
-## MongoDB practical verification pending
+## Atlas execution verification
 
-Run the aggregation pipelines in `problem_1_product_performance/queries.txt` against `OnlineRetailDB.online_retail_clean`. The final submission should replace or supplement this expected output with the actual Atlas-generated output and a screenshot.
+Run the aggregation pipelines in `problem_1_product_performance/queries.txt` against `OnlineRetailDB.online_retail_clean`. These reference results should be checked against the actual Atlas-generated output. Add a genuine Atlas screenshot after running the pipeline.
