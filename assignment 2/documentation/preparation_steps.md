@@ -2,7 +2,7 @@
 
 1. Download the official UCI ZIP and preserve the original workbook under data/raw/.
 2. Read the workbook and record raw row count, columns, types, missingness and date parse failures.
-3. Preserve InvoiceNo, StockCode and CustomerID as strings.
+3. Preserve InvoiceNo and StockCode as strings; normalize Excel numeric CustomerID values to integer-like strings (e.g. 17850, not 17850.0).
 4. Trim text; convert blank descriptions, customer IDs and countries to null.
 5. Parse InvoiceDate; count parse failures without inventing replacement dates.
 6. Convert Quantity and UnitPrice to numeric types.
