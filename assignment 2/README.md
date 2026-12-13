@@ -23,6 +23,7 @@ Python 3.10+:
     export MONGODB_URI='mongodb://localhost:27017'
     python scripts/import_to_mongodb.py
     python scripts/run_analysis.py
+    streamlit run dashboard/dashboard.py
 
 Windows PowerShell: use $env:MONGODB_URI instead of export.
 
@@ -31,6 +32,6 @@ Database: OnlineRetailDB. Collection: online_retail_clean. Import replaces this 
 ## Quality and analysis rules
 Cancellation and negative-quantity rows are retained and flagged, but excluded from positive-sales analysis. Missing CustomerID is retained but excluded from customer attribution; its sales value must be reported. Exact duplicate source rows are removed and counted. Extreme values are investigated and retained unless a source error is established. Product costs, margin, stock levels and promotion spend are unavailable. All outputs must be generated from the downloaded workbook and MongoDB; no illustrative values should be presented as actual.
 
-See documentation/ for source, data dictionary, preparation and quality checklist; problem_1_product_performance/ and problem_2_customer_behaviour/ for statements and queries; scripts/ for reproducibility.
+See documentation/ for source, data dictionary, preparation and quality checklist; problem_1_product_performance/ and problem_2_customer_behaviour/ for statements and queries; scripts/ for reproducibility; dashboard/ for the integrated dashboard supporting both business problems. The dashboard is part of this assignment, not a separate third assignment. Verified workbook-derived results and the quality report are in outputs/.
 
 AI-use disclosure: Generative AI assisted with project planning, documentation and query drafting. Dataset preparation, validation and MongoDB outputs must be reproduced and checked using the supplied scripts.
