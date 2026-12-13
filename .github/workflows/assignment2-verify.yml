@@ -3,16 +3,23 @@ name: Assignment 2 — MongoDB and Dashboard Verification
 on:
   push:
     paths:
-      - "assignment 2/**"
+      - "assignment 2/scripts/**"
+      - "assignment 2/dashboard/**"
+      - "assignment 2/problem_1_product_performance/queries.txt"
+      - "assignment 2/problem_2_customer_behaviour/queries.txt"
+      - "assignment 2/requirements.txt"
       - ".github/workflows/assignment2-verify.yml"
   workflow_dispatch:
+
+concurrency:
+  group: assignment2-verification
+  cancel-in-progress: false
 
 permissions:
   contents: write
 
 jobs:
   verify:
-    # Avoid a second run when this workflow commits generated evidence.
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     services:
@@ -77,14 +84,19 @@ jobs:
 
       - name: Save verified evidence to repository
         run: |
+          cp "assignment 2/data/processed/quality_report.json" "assignment 2/outputs/quality_report.json"
+          cp "assignment 2/data/processed/quality_report.md" "assignment 2/outputs/quality_report.md"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "assignment 2/outputs/mongodb_execution_outputs.md" \
+                  "assignment 2/outputs/problem_1_product_performance_results.md" \
+                  "assignment 2/outputs/problem_2_customer_behaviour_results.md" \
                   "assignment 2/outputs/quality_report.json" \
                   "assignment 2/outputs/quality_report.md" \
                   "assignment 2/outputs/dashboard_screenshot.png"
           if ! git diff --cached --quiet; then
             git commit -m "Add verified MongoDB results and dashboard evidence"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
             git push
           fi
 
@@ -94,6 +106,8 @@ jobs:
           name: assignment-2-verification-evidence
           path: |
             assignment 2/outputs/mongodb_execution_outputs.md
+            assignment 2/outputs/problem_1_product_performance_results.md
+            assignment 2/outputs/problem_2_customer_behaviour_results.md
             assignment 2/outputs/quality_report.json
             assignment 2/outputs/quality_report.md
             assignment 2/outputs/dashboard_screenshot.png
