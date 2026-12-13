@@ -64,16 +64,34 @@ For every chart, use data source `OnlineRetailDB.online_retail_clean`. Apply the
 - Chart type: Donut
 - Category: customer ID availability (identified vs missing)
 - Value: Sum of `LineSalesGBP`
-- Use a calculated field or chart pipeline to classify a record as identified only when `CustomerID` is a non-empty string. Treat null, missing and non-string IDs as unattributed.
+- In the chart's **Customize → General → Aggregation Pipeline** editor, use:
+  ```javascript
+  [
+    {$match: {IsPositiveSale: true}},
+    {$set: {CustomerAttribution: {$cond: [
+      {$and: [{$eq: [{$type: "$CustomerID"}, "string"]}, {$ne: ["$CustomerID", ""]}]},
+      "Identified customer", "CustomerID missing"
+    ]}}},
+    {$group: {_id: "$CustomerAttribution", SalesValueGBP: {$sum: "$LineSalesGBP"}}},
+    {$project: {_id: 0, CustomerAttribution: "$_id", SalesValueGBP: 1}}
+  ]
+  ```
+- Category: `CustomerAttribution`; Value: `SalesValueGBP` (sum).
 - Title: **Sales Value: Identified vs Unattributed Customers**
 
 ### Chart 5 — One-time vs repeat customers
-Build a chart pipeline that:
-1. Matches `IsPositiveSale = true` and `CustomerID` of BSON type string with a non-empty value.
-2. Groups by `CustomerID`, sums `LineSalesGBP`, and collects distinct `InvoiceNo`.
-3. Calculates invoice count.
-4. Classifies customers with 2+ distinct invoices as **Repeat**, otherwise **One-time**.
-5. Groups by customer type and counts customers; sums sales value.
+Use this exact aggregation pipeline in the chart's **Customize → General → Aggregation Pipeline** editor:
+```javascript
+[
+  {$match: {IsPositiveSale: true, CustomerID: {$type: "string", $ne: ""}}},
+  {$group: {_id: "$CustomerID", CustomerSalesGBP: {$sum: "$LineSalesGBP"}, Invoices: {$addToSet: "$InvoiceNo"}}},
+  {$set: {InvoiceCount: {$size: "$Invoices"}}},
+  {$set: {CustomerType: {$cond: [{$gte: ["$InvoiceCount", 2]}, "Repeat", "One-time"]}}},
+  {$group: {_id: "$CustomerType", CustomerCount: {$sum: 1}, SalesValueGBP: {$sum: "$CustomerSalesGBP"}}},
+  {$project: {_id: 0, CustomerType: "$_id", CustomerCount: 1, SalesValueGBP: 1}}
+]
+```
+For Chart 5, use `CustomerType` as category and `CustomerCount` as value. For Chart 6, use `CustomerType` as category and `SalesValueGBP` as value. This excludes null, missing and non-string customer IDs.
 - Chart type: Column
 - Category: customer type
 - Value: customer count
