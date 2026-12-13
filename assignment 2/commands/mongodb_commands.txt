@@ -1,0 +1,36 @@
+// Run these commands in mongosh after importing the prepared dataset.
+// The Python scripts are the recommended reproducible import/analysis route.
+
+use OnlineRetailDB
+
+// Confirm import count and date coverage
+db.online_retail_clean.countDocuments({})
+db.online_retail_clean.aggregate([
+  {$group:{_id:null,firstDate:{$min:"$InvoiceDate"},lastDate:{$max:"$InvoiceDate"},
+    records:{$sum:1},missingCustomerIDs:{$sum:{$cond:[{$in:["$CustomerID",[null,""]]},1,0]}}}}
+])
+
+// Business Problem 1 — product performance
+// Positive sales: not a cancellation, Quantity > 0 and UnitPrice > 0.
+db.online_retail_clean.aggregate([
+  {$match:{IsPositiveSale:true}},
+  {$group:{_id:"$StockCode",description:{$first:"$Description"},
+    salesValueGBP:{$sum:"$LineSalesGBP"},unitsSold:{$sum:"$Quantity"},
+    invoices:{$addToSet:"$InvoiceNo"}}},
+  {$project:{_id:0,stockCode:"$_id",description:1,salesValueGBP:1,
+    unitsSold:1,invoiceReach:{$size:"$invoices"}}},
+  {$sort:{salesValueGBP:-1}},{$limit:20}
+])
+
+// Business Problem 2 — customer segment comparison
+db.online_retail_clean.aggregate([
+  {$match:{IsPositiveSale:true,CustomerID:{$nin:[null,""]}}},
+  {$group:{_id:"$CustomerID",salesValueGBP:{$sum:"$LineSalesGBP"},
+    invoices:{$addToSet:"$InvoiceNo"}}},
+  {$project:{salesValueGBP:1,invoiceCount:{$size:"$invoices"}}},
+  {$set:{segment:{$cond:[{$gte:["$invoiceCount",2]},"Repeat","One-time"]}}},
+  {$group:{_id:"$segment",customers:{$sum:1},
+    salesValueGBP:{$sum:"$salesValueGBP"},
+    averageSalesPerCustomerGBP:{$avg:"$salesValueGBP"}}},
+  {$sort:{_id:1}}
+])
