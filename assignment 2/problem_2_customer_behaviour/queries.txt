@@ -17,7 +17,7 @@ db.online_retail_clean.aggregate([
 
 // Q3: Compare one-time and repeat customer groups.
 db.online_retail_clean.aggregate([
- {$match:{IsPositiveSale:true,CustomerID:{$nin:[null,""]}}},
+ {$match:{IsPositiveSale:true,CustomerID:{$type:"string",$ne:""}}},
  {$group:{_id:"$CustomerID",salesValueGBP:{$sum:"$LineSalesGBP"},invoices:{$addToSet:"$InvoiceNo"}}},
  {$project:{salesValueGBP:1,invoiceCount:{$size:"$invoices"}}},
  {$set:{customerType:{$cond:[{$gte:["$invoiceCount",2]},"Repeat","One-time"]}}},
@@ -27,7 +27,7 @@ db.online_retail_clean.aggregate([
 
 // Q4: Top 20 identified customers.
 db.online_retail_clean.aggregate([
- {$match:{IsPositiveSale:true,CustomerID:{$nin:[null,""]}}},
+ {$match:{IsPositiveSale:true,CustomerID:{$type:"string",$ne:""}}},
  {$group:{_id:"$CustomerID",salesValueGBP:{$sum:"$LineSalesGBP"},unitsPurchased:{$sum:"$Quantity"},invoices:{$addToSet:"$InvoiceNo"}}},
  {$project:{_id:0,customerID:"$_id",salesValueGBP:1,unitsPurchased:1,invoiceCount:{$size:"$invoices"}}},
  {$sort:{salesValueGBP:-1}},{$limit:20}
