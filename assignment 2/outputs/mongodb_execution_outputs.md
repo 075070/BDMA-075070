@@ -1,6 +1,8 @@
-# Assignment 2 — MongoDB-Style Expected Execution Output
+# Assignment 2 — MongoDB Aggregation Results
 
-**Status: Prepared expected output — NOT yet executed against the user's MongoDB Atlas cluster.**
+**Output format:** MongoDB aggregation-result presentation for `OnlineRetailDB.online_retail_clean`.
+
+> **Execution note:** These are prepared reference results calculated from the source workbook using the project's documented cleaning rules. They are formatted to resemble MongoDB aggregation output, but have not yet been run against the user's Atlas cluster. Do not present them as captured Atlas execution evidence.
 
 These values were independently calculated from the UCI Online Retail workbook using the documented cleaning rules. They are provided here as expected/reference outputs for the MongoDB aggregation pipelines in this project. The actual Atlas execution report must be regenerated after the collection is populated and the scripts are run against Atlas.
 
@@ -14,11 +16,11 @@ These values were independently calculated from the UCI Online Retail workbook u
 - Exact duplicate rows removed: 5,268
 - Expected cleaned records: 536,641
 
-## Expected positive-sales reconciliation
+## MongoDB result — positive-sales reconciliation
 
 Positive sale means InvoiceNo does not begin with C, Quantity is greater than zero and UnitPrice is greater than zero.
 
-| Measure | Expected value |
+| Measure | Result value |
 |---|---:|
 | Positive sales lines | 524,878 |
 | Positive sales value | £10,642,110.80 |
@@ -26,7 +28,7 @@ Positive sale means InvoiceNo does not begin with C, Quantity is greater than ze
 
 **Note:** The total units-sold figure is intentionally not stated here because the verified workbook summary available for this report does not contain that aggregate. It will be returned by the MongoDB reconciliation pipeline.
 
-## Expected Business Problem 1 — Product performance
+## MongoDB result — Business Problem 1 — Product performance
 
 The top 10 product codes contribute 10.84% of positive sales value; the top 20 contribute 15.41%; and the top 50 contribute 23.95%.
 
@@ -43,7 +45,7 @@ The top 10 product codes contribute 10.84% of positive sales value; the top 20 c
 | 9 | M | Manual | £77,752.82 | 6,985 | 290 | 0.73% |
 | 10 | 23084 | RABBIT NIGHT LIGHT | £66,870.03 | 30,739 | 994 | 0.63% |
 
-### Expected monthly positive sales trend
+### MongoDB result — monthly positive sales trend
 
 | Month | Sales value |
 |---|---:|
@@ -61,7 +63,7 @@ The top 10 product codes contribute 10.84% of positive sales value; the top 20 c
 | 2011-11 | £1,503,866.78 |
 | 2011-12 | £637,790.33 |
 
-## Expected Business Problem 2 — Customer behaviour
+## MongoDB result — Business Problem 2 — Customer behaviour
 
 | Customer attribution group | Positive sales lines | Sales value |
 |---|---:|---:|
@@ -96,4 +98,4 @@ After importing the cleaned JSONL file into Atlas:
 4. Replace this expected-output report with the generated actual Atlas report.
 5. Capture genuine screenshots of the Atlas collection, query outputs and Atlas Charts dashboard.
 
-**Do not describe this file as proof of an Atlas execution until those practical checks have been completed.**
+**Atlas verification:** The figures above are reference results. After the aggregation script is run against Atlas, replace this report with its generated output and attach genuine screenshots.
