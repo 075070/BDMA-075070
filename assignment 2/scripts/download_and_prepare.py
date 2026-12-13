@@ -18,6 +18,16 @@ def txt(v):
     s=str(v).strip()
     return s if s else None
 
+def customer_id(v):
+    if pd.isna(v): return None
+    try:
+        n=float(v)
+        if n.is_integer(): return str(int(n))
+    except (ValueError,TypeError):
+        pass
+    s=str(v).strip()
+    return s if s else None
+
 def dec(v):
     try:
         d=Decimal(str(v))
@@ -44,8 +54,9 @@ def main():
     exact_dup=None
     df=df[COLS].copy()
     df["SourceRowNumber"]=range(2,raw_n+2)
-    for c in ["InvoiceNo","StockCode","Description","CustomerID","Country"]:
+    for c in ["InvoiceNo","StockCode","Description","Country"]:
         df[c]=df[c].map(txt)
+    df["CustomerID"]=df["CustomerID"].map(customer_id)
     df["InvoiceNo"]=df["InvoiceNo"].str.upper()
     df["StockCode"]=df["StockCode"].str.upper()
     exact_dup=int(df.duplicated(subset=COLS).sum())
