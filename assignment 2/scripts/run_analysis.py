@@ -40,7 +40,7 @@ def main():
         "salesValueGBP":{"$sum":"$LineSalesGBP"},"unitsSold":{"$sum":"$Quantity"},"salesLines":{"$sum":1}}},
       {"$sort":{"_id":1}}]
     coverage=[{"$match":{"IsPositiveSale":True}},
-      {"$group":{"_id":{"$cond":[{"$and":[{"$ne":["$CustomerID",None]},{"$ne":["$CustomerID",""]}]},"Identified customer","CustomerID missing"]},
+      {"$group":{"_id":{"$cond":[{"$and":[{"$eq":[{"$type":"$CustomerID"},"string"]},{"$ne":["$CustomerID",""]}]},"Identified customer","CustomerID missing"]},
       "salesLines":{"$sum":1},"salesValueGBP":{"$sum":"$LineSalesGBP"}}},{"$sort":{"_id":1}}]
     segments=[{"$match":{"IsPositiveSale":True,"CustomerID":{"$type":"string","$ne":""}}},
       {"$group":{"_id":"$CustomerID","salesValueGBP":{"$sum":"$LineSalesGBP"},"invoices":{"$addToSet":"$InvoiceNo"}}},
@@ -72,7 +72,9 @@ def main():
       "- The dataset is historical and observational; do not make causal claims."]
     out=ROOT/"outputs"/"mongodb_execution_outputs.md"
     out.parent.mkdir(parents=True,exist_ok=True)
-    out.write_text("\n".join(lines)+"\n",encoding="utf-8")
+    out.write_text("
+".join(lines)+"
+",encoding="utf-8")
     problem_outputs = {
       "problem_1_product_performance_results.md": ["positive_sales_reconciliation","top_20_products","product_concentration","monthly_sales"],
       "problem_2_customer_behaviour_results.md": ["customer_id_coverage","one_time_vs_repeat","top_20_customers"]
@@ -81,8 +83,11 @@ def main():
         report = ["# MongoDB Execution Results", "", f"Generated UTC: {datetime.now(timezone.utc).isoformat()}", ""]
         for key in keys:
             report += ["## " + key.replace("_"," ").title(), "", json.dumps(norm(result[key]), indent=2, ensure_ascii=False), ""]
-        (ROOT/"outputs"/filename).write_text("\n".join(report)+"\n", encoding="utf-8")
-    print(f"MongoDB verification passed: {result[\"collection_count\"]:,} documents; customer ID type check passed.")\n    print("Actual results written to",out)
+        (ROOT/"outputs"/filename).write_text("
+".join(report)+"
+", encoding="utf-8")
+    print(f"MongoDB verification passed: {result[\"collection_count\"]:,} documents; customer ID type check passed.")
+    print("Actual results written to",out)
     client.close()
 
 if __name__=="__main__":
