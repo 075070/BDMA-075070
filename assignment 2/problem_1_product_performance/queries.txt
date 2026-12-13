@@ -1,0 +1,33 @@
+use OnlineRetailDB
+
+// Q1: Reconcile positive sales lines, units and value.
+db.online_retail_clean.aggregate([
+ {$match:{IsPositiveSale:true}},
+ {$group:{_id:null,salesLines:{$sum:1},unitsSold:{$sum:"$Quantity"},salesValueGBP:{$sum:"$LineSalesGBP"}}}
+])
+
+// Q2: Top 20 products with units and invoice reach.
+db.online_retail_clean.aggregate([
+ {$match:{IsPositiveSale:true}},
+ {$group:{_id:"$StockCode",description:{$first:"$Description"},salesValueGBP:{$sum:"$LineSalesGBP"},unitsSold:{$sum:"$Quantity"},invoices:{$addToSet:"$InvoiceNo"}}},
+ {$project:{_id:0,stockCode:"$_id",description:1,salesValueGBP:1,unitsSold:1,invoiceCount:{$size:"$invoices"}}},
+ {$sort:{salesValueGBP:-1}},{$limit:20}
+])
+
+// Q3: Contribution and cumulative concentration; MongoDB 5.0+.
+db.online_retail_clean.aggregate([
+ {$match:{IsPositiveSale:true}},
+ {$group:{_id:"$StockCode",description:{$first:"$Description"},salesValueGBP:{$sum:"$LineSalesGBP"}}},
+ {$setWindowFields:{sortBy:{salesValueGBP:-1,_id:1},output:{cumulativeSalesGBP:{$sum:"$salesValueGBP",window:{documents:["unbounded","current"]}}}}},
+ {$group:{_id:null,totalSalesGBP:{$sum:"$salesValueGBP"},products:{$push:{stockCode:"$_id",description:"$description",salesValueGBP:"$salesValueGBP",cumulativeSalesGBP:"$cumulativeSalesGBP"}}}},
+ {$unwind:"$products"},
+ {$project:{_id:0,stockCode:"$products.stockCode",description:"$products.description",salesValueGBP:"$products.salesValueGBP",contributionPct:{$multiply:[{$divide:["$products.salesValueGBP","$totalSalesGBP"]},100]},cumulativeContributionPct:{$multiply:[{$divide:["$products.cumulativeSalesGBP","$totalSalesGBP"]},100]}}},
+ {$sort:{salesValueGBP:-1}},{$limit:20}
+])
+
+// Q4: Monthly positive sales trend.
+db.online_retail_clean.aggregate([
+ {$match:{IsPositiveSale:true}},
+ {$group:{_id:{$dateToString:{format:"%Y-%m",date:"$InvoiceDate"}},salesValueGBP:{$sum:"$LineSalesGBP"},unitsSold:{$sum:"$Quantity"},salesLines:{$sum:1}}},
+ {$sort:{_id:1}}
+])
