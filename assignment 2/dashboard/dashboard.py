@@ -8,8 +8,8 @@ ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/"data"/"processed"/"online_retail_clean.jsonl"
 
 st.set_page_config(page_title="Online Retail — Assignment 2",layout="wide")
-st.title("Online Retail — Assignment 2 Dashboard")
-st.caption("Two business problems: product performance and customer purchase behaviour.")
+st.title("Online Retail — Assignment 2 Dashboard (Local Preview)")
+st.caption("Optional local preview only. The official submitted dashboard is built in MongoDB Atlas Charts; see atlas_charts_setup.md.")
 
 if not DATA.exists():
     st.error("Prepared JSONL not found. Run: python scripts/download_and_prepare.py")
