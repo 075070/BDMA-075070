@@ -1,0 +1,37 @@
+{
+  "raw_rows": 541909,
+  "raw_exact_duplicates": 5268,
+  "cleaned_rows": 536641,
+  "unusable_rows_excluded": 0,
+  "invalid_dates_before_cleaning": 0,
+  "invalid_quantities_before_cleaning": 0,
+  "invalid_prices_before_cleaning": 0,
+  "missing_customer_id": 135037,
+  "missing_description": 1454,
+  "missing_country": 0,
+  "cancellation_rows": 9251,
+  "negative_quantity_rows": 10587,
+  "zero_quantity_rows": 0,
+  "negative_price_rows": 2,
+  "zero_price_rows": 2510,
+  "positive_sales_rows": 524878,
+  "positive_sales_value_gbp": "10642110.804000001",
+  "positive_sales_with_customer_id": 392692,
+  "positive_sales_value_with_customer_id_gbp": "8887208.894000001",
+  "positive_sales_value_without_customer_id_gbp": "1754901.9099999997",
+  "date_min": "2010-12-01T08:26:00",
+  "date_max": "2011-12-09T12:50:00",
+  "quantity_quantiles": {
+    "0.5": 3.0,
+    "0.95": 30.0,
+    "0.99": 100.0,
+    "0.999": 480.0
+  },
+  "unit_price_quantiles_gbp": {
+    "0.5": 2.08,
+    "0.95": 9.95,
+    "0.99": 18.0,
+    "0.999": 207.90879999999538
+  },
+  "cleaned_jsonl": "data/processed/online_retail_clean.jsonl"
+}
