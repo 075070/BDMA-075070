@@ -69,6 +69,15 @@ def main():
     out=ROOT/"outputs"/"mongodb_execution_outputs.md"
     out.parent.mkdir(parents=True,exist_ok=True)
     out.write_text("\n".join(lines)+"\n",encoding="utf-8")
+    problem_outputs = {
+      "problem_1_product_performance_results.md": ["positive_sales_reconciliation","top_20_products","product_concentration","monthly_sales"],
+      "problem_2_customer_behaviour_results.md": ["customer_id_coverage","one_time_vs_repeat","top_20_customers"]
+    }
+    for filename, keys in problem_outputs.items():
+        report = ["# MongoDB Execution Results", "", f"Generated UTC: {datetime.now(timezone.utc).isoformat()}", ""]
+        for key in keys:
+            report += ["## " + key.replace("_"," ").title(), "", json.dumps(norm(result[key]), indent=2, ensure_ascii=False), ""]
+        (ROOT/"outputs"/filename).write_text("\n".join(report)+"\n", encoding="utf-8")
     print("Actual results written to",out)
     client.close()
 
