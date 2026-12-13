@@ -42,7 +42,7 @@ def main():
     coverage=[{"$match":{"IsPositiveSale":True}},
       {"$group":{"_id":{"$cond":[{"$and":[{"$ne":["$CustomerID",None]},{"$ne":["$CustomerID",""]}]},"Identified customer","CustomerID missing"]},
       "salesLines":{"$sum":1},"salesValueGBP":{"$sum":"$LineSalesGBP"}}},{"$sort":{"_id":1}}]
-    segments=[{"$match":{"IsPositiveSale":True,"CustomerID":{"$nin":[None,""]}}},
+    segments=[{"$match":{"IsPositiveSale":True,"CustomerID":{"$type":"string","$ne":""}}},
       {"$group":{"_id":"$CustomerID","salesValueGBP":{"$sum":"$LineSalesGBP"},"invoices":{"$addToSet":"$InvoiceNo"}}},
       {"$project":{"salesValueGBP":1,"invoiceCount":{"$size":"$invoices"}}},
       {"$set":{"customerType":{"$cond":[{"$gte":["$invoiceCount",2]},"Repeat","One-time"]}}},
@@ -52,6 +52,10 @@ def main():
       {"$group":{"_id":"$CustomerID","salesValueGBP":{"$sum":"$LineSalesGBP"},"unitsPurchased":{"$sum":"$Quantity"},"invoices":{"$addToSet":"$InvoiceNo"}}},
       {"$project":{"_id":0,"customerID":"$_id","salesValueGBP":1,"unitsPurchased":1,"invoiceCount":{"$size":"$invoices"}}},
       {"$sort":{"salesValueGBP":-1}},{"$limit":20}]
+    # Fail fast if CustomerID contains non-finite numeric values; they must be represented as null.
+    bad_customer_types=col.count_documents({"CustomerID":{"$type":["double","int","long"]}})
+    if bad_customer_types:
+        raise RuntimeError(f"CustomerID quality check failed: {bad_customer_types:,} records have numeric IDs; expected string or null.")
     result={"collection_count":col.count_documents({}),"positive_sales_reconciliation":list(col.aggregate(reconcile)),
       "top_20_products":list(col.aggregate(products)),"product_concentration":list(col.aggregate(concentration)),
       "monthly_sales":list(col.aggregate(monthly)),"customer_id_coverage":list(col.aggregate(coverage)),
@@ -78,7 +82,7 @@ def main():
         for key in keys:
             report += ["## " + key.replace("_"," ").title(), "", json.dumps(norm(result[key]), indent=2, ensure_ascii=False), ""]
         (ROOT/"outputs"/filename).write_text("\n".join(report)+"\n", encoding="utf-8")
-    print("Actual results written to",out)
+    print(f"MongoDB verification passed: {result[\"collection_count\"]:,} documents; customer ID type check passed.")\n    print("Actual results written to",out)
     client.close()
 
 if __name__=="__main__":
