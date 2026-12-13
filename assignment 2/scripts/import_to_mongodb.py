@@ -16,7 +16,7 @@ def main():
     client=MongoClient(URI,serverSelectionTimeoutMS=10000)
     client.admin.command("ping")
     col=client["OnlineRetailDB"]["online_retail_clean"]
-    col.drop()  # deliberate re-import reset for this dedicated collection
+    # Clear documents without dropping the collection; this preserves Atlas Charts data-source bindings and indexes.\n    col.delete_many({})
     batch=[]; total=0
     with FILE.open(encoding="utf-8") as f:
         for line in f:
@@ -34,7 +34,7 @@ def main():
         total+=len(batch)
     for field in ("InvoiceNo","StockCode","CustomerID","InvoiceDate","IsPositiveSale"):
         col.create_index([(field,ASCENDING)])
-    print(f"Imported {total:,}; MongoDB count={col.count_documents({}):,}")
+    actual=col.count_documents({})\n    if actual != total: raise RuntimeError(f"Import reconciliation failed: streamed {total:,}, collection has {actual:,}.")\n    print(f"Imported {total:,}; MongoDB count={actual:,}; database=OnlineRetailDB; collection=online_retail_clean")
     client.close()
 
 if __name__=="__main__":
