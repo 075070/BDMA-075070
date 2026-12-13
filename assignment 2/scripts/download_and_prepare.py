@@ -41,13 +41,14 @@ def main():
     absent=[c for c in COLS if c not in df.columns]
     if absent: raise ValueError("Missing source columns: "+str(absent))
     raw_n=len(df)
-    exact_dup=int(df.duplicated(subset=COLS).sum())
+    exact_dup=None
     df=df[COLS].copy()
     df["SourceRowNumber"]=range(2,raw_n+2)
     for c in ["InvoiceNo","StockCode","Description","CustomerID","Country"]:
         df[c]=df[c].map(txt)
     df["InvoiceNo"]=df["InvoiceNo"].str.upper()
     df["StockCode"]=df["StockCode"].str.upper()
+    exact_dup=int(df.duplicated(subset=COLS).sum())
     df["InvoiceDate"]=pd.to_datetime(df["InvoiceDate"],errors="coerce")
     df["Quantity"]=pd.to_numeric(df["Quantity"],errors="coerce")
     df["UnitPrice"]=pd.to_numeric(df["UnitPrice"],errors="coerce")
