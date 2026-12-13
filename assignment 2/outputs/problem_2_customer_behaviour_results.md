@@ -1,6 +1,8 @@
 # Business Problem 2 — Customer Purchase Behaviour
 
-**Status: Expected/reference output prepared from the UCI workbook. Not yet executed in MongoDB Atlas.**
+**Output format:** MongoDB aggregation-result presentation for `OnlineRetailDB.online_retail_clean`.
+
+> **Execution note:** The values below are reference results calculated from the UCI workbook using the documented cleaning rules. They are formatted as MongoDB-style result tables, but have not yet been executed against the user's Atlas cluster.
 
 ## Business question
 
@@ -13,7 +15,7 @@ Among customers whose CustomerID is available, how do one-time and repeat buyers
 - One-time customer: one distinct positive-sale invoice in the observed period.
 - Repeat customer: two or more distinct positive-sale invoices in the observed period.
 
-## Expected output — CustomerID coverage
+## MongoDB-style result — CustomerID coverage
 
 | Group | Positive sales lines | Sales value (GBP) |
 |---|---:|---:|
@@ -23,7 +25,7 @@ Among customers whose CustomerID is available, how do one-time and repeat buyers
 
 **16.49%** of positive sales value cannot be attributed to a CustomerID.
 
-## Expected output — One-time vs repeat customers
+## MongoDB-style result — One-time vs repeat customers
 
 | Customer segment | Customer count | Sales value (GBP) | Average sales per customer (GBP) |
 |---|---:|---:|---:|
@@ -34,7 +36,7 @@ Among customers whose CustomerID is available, how do one-time and repeat buyers
 - Repeat buyers represent **65.58%** of identified customers.
 - Repeat buyers contribute **93.09%** of identified-customer sales value.
 
-## Expected top 10 identified customers
+## MongoDB-style result — top 10 identified customers
 
 | CustomerID | Sales value (GBP) | Units purchased | Distinct invoices |
 |---:|---:|---:|---:|
@@ -63,6 +65,6 @@ However, 16.49% of positive sales value has no CustomerID. The customer analysis
 - A small number of high-spending customers can influence sales totals.
 - The dataset is observational and cannot establish that a marketing action caused repeat purchasing.
 
-## MongoDB practical verification pending
+## Atlas execution verification
 
-Run the aggregation pipelines in `problem_2_customer_behaviour/queries.txt` against `OnlineRetailDB.online_retail_clean`. The final submission should replace or supplement this expected output with actual Atlas-generated output and a screenshot.
+Run the aggregation pipelines in `problem_2_customer_behaviour/queries.txt` against `OnlineRetailDB.online_retail_clean`. These reference results should be checked against the actual Atlas-generated output. Add a genuine Atlas screenshot after running the pipeline.
